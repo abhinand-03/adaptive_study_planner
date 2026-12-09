@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}Syllabus Verification — GATE CSE Study Planner{% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="page-header">
+        <div>
+            <h1 style="margin-bottom: 4px;">GATE CSE Syllabus Verification</h1>
+            <p class="muted" style="margin: 0;">Check the topics you want to include in your study plan, then click Confirm Syllabus.</p>
+        </div>
+        <div>
+            <button type="button" class="btn btn-secondary" style="margin-top: 0; opacity: 0.65; cursor: not-allowed;" disabled>
+                Upload syllabus (coming soon)
+            </button>
+        </div>
+    </div>
+
+    {% if grouped_syllabus %}
+    <form method="post" action="{{ url_for('student.syllabus') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+        {% for group in grouped_syllabus %}
+        <div class="stack-gap">
+            <h3>{{ group.subject }}</h3>
+            {% for row in group['items'] %}
+            <label class="checkbox-row" style="font-weight: 400; margin-top: 8px;">
+                <input
+                    type="checkbox"
+                    name="topic_ids"
+                    value="{{ row.topic_id }}"
+                    {% if row.included %}checked{% endif %}
+                >
+                <span>
+                    <strong>{{ row.topic.name }}</strong>
+                    <span class="muted">
+                        (Weightage: {{ row.topic.gate_weightage }}m, Difficulty: {{ row.topic.difficulty }}/5, Est: {{ row.topic.est_hours }}h)
+                    </span>
+                </span>
+            </label>
+            {% endfor %}
+        </div>
+        {% endfor %}
+
+        <p>
+            <button type="submit" class="btn btn-primary">Confirm Syllabus</button>
+            <a class="btn btn-secondary" href="{{ url_for('student.dashboard') }}">Back</a>
+        </p>
+    </form>
+    {% else %}
+    <p class="muted">
+        No syllabus topics exist in the database yet. Ask your admin to run <code>python scripts/seed_syllabus.py</code> or add topics in the Admin panel.
+    </p>
+    {% endif %}
+</div>
+{% endblock %}

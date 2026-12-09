@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% block title %}Progress — GATE CSE Study Planner{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>Study Progress</h1>
+    <p class="muted">Summary of your study sessions by status and your latest verified-question quiz scores per topic.</p>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-value">{{ status_counts.completed }}</div>
+            <div class="stat-label">Completed Sessions</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">{{ status_counts.planned }}</div>
+            <div class="stat-label">Planned Sessions</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">{{ status_counts.missed }}</div>
+            <div class="stat-label">Missed Sessions</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">{{ status_counts.postponed }}</div>
+            <div class="stat-label">Postponed Sessions</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">{{ status_counts.skipped }}</div>
+            <div class="stat-label">Skipped Sessions</div>
+        </div>
+    </div>
+</div>
+
+<div class="card stack-gap">
+    <h2>Topic Scores (%)</h2>
+    {% if topic_labels %}
+        <div style="position: relative; max-width: 820px; min-height: 320px;">
+            <canvas
+                id="topicScoresChart"
+                data-labels="{{ topic_labels | tojson | forceescape }}"
+                data-scores="{{ topic_values | tojson | forceescape }}"
+            ></canvas>
+        </div>
+    {% else %}
+        <p class="muted">No topic scores yet. Take a quiz to see your progress chart.</p>
+    {% endif %}
+</div>
+
+{% if topic_labels %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+<script>
+(function () {
+    const ctx = document.getElementById("topicScoresChart");
+    if (!ctx || typeof Chart === "undefined") return;
+
+    const labels = JSON.parse(ctx.dataset.labels || "[]");
+    const scores = JSON.parse(ctx.dataset.scores || "[]");
+
+    new Chart(ctx, {
+        type: "bar",
+        data: {
+            labels: labels,
+            datasets: [{
+                label: "Score (%)",
+                data: scores,
+                backgroundColor: scores.map(function (v) {
+                    return v < 50 ? "rgba(220, 38, 38, 0.75)" : "rgba(37, 99, 235, 0.75)";
+                }),
+                borderWidth: 1
+            }]
+        },
+        options: {
+            responsive: true,
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    max: 100,
+                    title: { display: true, text: "Score (%)" }
+                }
+            }
+        }
+    });
+})();
+</script>
+{% endif %}
+{% endblock %}

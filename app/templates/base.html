@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Adaptive Study Planner (GATE CSE){% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a class="brand" href="{{ url_for('index') }}">GATE CSE Study Planner</a>
+            <nav class="nav-links">
+                {% if current_user.is_authenticated %}
+                    {% if current_user.role == 'admin' %}
+                        <a href="{{ url_for('admin.dashboard') }}">Dashboard</a>
+                        <a href="{{ url_for('admin.users_list') }}">Users</a>
+                        <a href="{{ url_for('admin.topics_list') }}">Topics</a>
+                        <a href="{{ url_for('admin.questions_list') }}">Questions</a>
+                        <a href="{{ url_for('admin.analytics') }}">Analytics</a>
+                    {% else %}
+                        <a href="{{ url_for('student.dashboard') }}">Dashboard</a>
+                        <a href="{{ url_for('student.profile') }}">Profile</a>
+                        <a href="{{ url_for('student.syllabus') }}">Syllabus</a>
+                        <a href="{{ url_for('student.quiz_select') }}">Quiz</a>
+                        <a href="{{ url_for('student.weak_topics') }}">Weak Topics</a>
+                        <a href="{{ url_for('student.timetable') }}">Timetable</a>
+                        <a href="{{ url_for('student.progress') }}">Progress</a>
+                    {% endif %}
+                    <span class="nav-user">{{ current_user.name }} ({{ current_user.role }})</span>
+                    <form method="post" action="{{ url_for('auth.logout') }}" class="inline-form">
+                        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                        <button type="submit" class="btn btn-secondary">Logout</button>
+                    </form>
+                {% else %}
+                    <a href="{{ url_for('auth.login') }}">Login</a>
+                    <a href="{{ url_for('auth.register') }}">Register</a>
+                {% endif %}
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                <div class="flash-list">
+                    {% for category, message in messages %}
+                        <div class="flash flash-{{ category }}">{{ message }}</div>
+                    {% endfor %}
+                </div>
+            {% endif %}
+        {% endwith %}
+
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>

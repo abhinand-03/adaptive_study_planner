@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+{% block title %}Quiz: {{ topic.name }} — GATE CSE Study Planner{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>Quiz: {{ topic.name }}</h1>
+    <p class="muted">{{ topic.subject.name }} &middot; {{ questions|length }} verified question(s)</p>
+
+    <form method="post" action="{{ url_for('student.quiz_submit') }}" id="quiz-form">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <input type="hidden" name="topic_id" value="{{ topic.id }}">
+        <input type="hidden" name="started_ts" value="{{ started_ts }}">
+
+        {% for q in questions %}
+        <div class="card stack-gap question-block" data-qid="{{ q.id }}">
+            <input type="hidden" name="question_ids" value="{{ q.id }}">
+            <input type="hidden" name="time_{{ q.id }}" id="time_{{ q.id }}" value="0">
+
+            <p style="margin-top: 0;">
+                <strong>Q{{ loop.index }}.</strong>
+                <span class="badge badge-amber">{{ q.qtype }} &middot; {{ q.marks }} mark{{ '' if q.marks == 1 else 's' }}</span>
+                {% if q.source == 'sample' %}
+                    <span class="badge badge-green">Sample</span>
+                {% endif %}
+            </p>
+            <p>{{ q.question_text }}</p>
+
+            {% if q.qtype == 'MCQ' and q.options %}
+                {% for key, label in q.options.items() %}
+                    {% if label %}
+                    <label class="checkbox-row" style="font-weight: 400;">
+                        <input type="radio" name="answer_{{ q.id }}" value="{{ key }}">
+                        <span><strong>{{ key }}.</strong> {{ label }}</span>
+                    </label>
+                    {% endif %}
+                {% endfor %}
+            {% elif q.qtype == 'MSQ' and q.options %}
+                <p class="muted" style="font-size: 0.85rem;">Select all correct options:</p>
+                {% for key, label in q.options.items() %}
+                    {% if label %}
+                    <label class="checkbox-row" style="font-weight: 400;">
+                        <input type="checkbox" name="answer_{{ q.id }}" value="{{ key }}">
+                        <span><strong>{{ key }}.</strong> {{ label }}</span>
+                    </label>
+                    {% endif %}
+                {% endfor %}
+            {% else %}
+                <label for="nat_{{ q.id }}">Numerical Answer</label>
+                <input id="nat_{{ q.id }}" type="text" name="answer_{{ q.id }}" placeholder="Type exact answer">
+            {% endif %}
+        </div>
+        {% endfor %}
+
+        <p>
+            <button type="submit" class="btn btn-primary">Submit Quiz</button>
+            <a class="btn btn-secondary" href="{{ url_for('student.quiz_select') }}">Cancel</a>
+        </p>
+    </form>
+</div>
+
+<script>
+// Track rough seconds spent per question while the student interacts with it
+(function () {
+    const startTimes = {};
+    const totals = {};
+    let activeQid = null;
+
+    function switchQuestion(newQid) {
+        const now = Date.now();
+        if (activeQid && startTimes[activeQid]) {
+            totals[activeQid] = (totals[activeQid] || 0) + Math.round((now - startTimes[activeQid]) / 1000);
+            const hidden = document.getElementById("time_" + activeQid);
+            if (hidden) hidden.value = String(totals[activeQid]);
+        }
+        activeQid = newQid;
+        startTimes[newQid] = now;
+    }
+
+    document.querySelectorAll(".question-block").forEach(function (block) {
+        const qid = block.getAttribute("data-qid");
+        block.addEventListener("focusin", function () { switchQuestion(qid); });
+        block.addEventListener("click", function () { switchQuestion(qid); });
+    });
+
+    const form = document.getElementById("quiz-form");
+    if (form) {
+        form.addEventListener("submit", function () {
+            if (activeQid) switchQuestion(activeQid);
+        });
+    }
+})();
+</script>
+{% endblock %}

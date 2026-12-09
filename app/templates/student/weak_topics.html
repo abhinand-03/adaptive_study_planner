@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Weak Topics — GATE CSE Study Planner{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>Weak Topics &amp; Score Trends</h1>
+    <p class="muted">Topics are flagged as weak if your latest verified-question quiz score is below 50% or your last two quiz scores are declining.</p>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Subject</th>
+                    <th>Topic</th>
+                    <th>Latest Score</th>
+                    <th>Trend</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for s in scores %}
+                <tr>
+                    <td>{{ s.topic.subject.name }}</td>
+                    <td>{{ s.topic.name }}</td>
+                    <td>{{ s.score_percent }}%</td>
+                    <td>
+                        {% if s.trend == 'up' %}
+                            <span class="badge badge-green">Up</span>
+                        {% elif s.trend == 'down' %}
+                            <span class="badge badge-red">Down</span>
+                        {% else %}
+                            <span class="badge badge-amber">Flat</span>
+                        {% endif %}
+                    </td>
+                    <td>
+                        {% if s.weak_flag %}
+                            <span class="badge badge-red">Weak</span>
+                        {% else %}
+                            <span class="badge badge-green">Strong</span>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% else %}
+                <tr>
+                    <td colspan="5" class="muted">No quiz scores yet. Take a quiz to detect weak topics.</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        <a class="btn btn-primary" href="{{ url_for('student.quiz_select') }}">Take a Quiz</a>
+    </p>
+</div>
+{% endblock %}
