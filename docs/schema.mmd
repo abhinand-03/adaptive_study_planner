@@ -1,0 +1,190 @@
+erDiagram
+    EXAMS ||--o{ QUESTIONS : has_questions
+    EXAMS ||--o{ STUDY_ROOMS : prepared_in
+    EXAMS ||--|{ EXAM_SUBJECTS : covers
+    SUBJECTS ||--o{ EXAM_SUBJECTS : part_of
+    STUDENTS ||--o{ STUDY_ROOMS : creates
+    STUDY_ROOMS ||--|{ ROOM_SUBJECTS : includes
+    SUBJECTS ||--o{ ROOM_SUBJECTS : chosen_in
+    SUBJECTS ||--o{ TOPICS : contains
+    TOPICS |o--o{ TOPICS : parent_of
+    TOPICS ||--o{ QUESTIONS : classifies
+    QUESTIONS ||--|{ QUESTION_VERSIONS : has
+    QUESTION_VERSIONS ||--o{ QUESTION_OPTIONS : offers
+    STUDY_ROOMS ||--o{ QUIZZES : generates
+    TIMETABLES |o--o{ QUIZZES : schedules
+    QUIZZES ||--|{ QUIZ_QUESTIONS : contains
+    QUESTION_VERSIONS ||--o{ QUIZ_QUESTIONS : used_in
+    QUIZZES ||--o{ QUIZ_ATTEMPTS : attempted_as
+    QUIZ_ATTEMPTS ||--o{ ATTEMPT_ANSWERS : records
+    QUESTION_VERSIONS ||--o{ ATTEMPT_ANSWERS : answered_in
+    ATTEMPT_ANSWERS ||--o{ ANSWER_OPTIONS : selects
+    QUESTION_OPTIONS ||--o{ ANSWER_OPTIONS : selected_in
+    STUDY_ROOMS ||--o{ TIMETABLES : planned_by
+    TIMETABLES ||--|{ STUDY_TASKS : has
+    TOPICS ||--o{ STUDY_TASKS : studied_in
+    STUDY_ROOMS ||--o{ TOPIC_MASTERY : has
+    TOPICS ||--o{ TOPIC_MASTERY : measured_by
+    STUDY_ROOMS ||--o{ MASTERY_HISTORY : tracks
+    TOPICS ||--o{ MASTERY_HISTORY : tracked_for
+    QUIZ_ATTEMPTS ||--o{ MASTERY_HISTORY : produces
+    TIMETABLES ||--o| WEEKLY_SUMMARIES : summarised_by
+    WEEKLY_SUMMARIES |o--o| TIMETABLES : leads_to
+    STUDENTS {
+        uuid student_id PK
+        string full_name
+        string email UK
+        string password_hash
+        string college "optional"
+        string branch "optional"
+        int graduation_year "optional"
+        timestamp created_at
+    }
+    EXAMS {
+        int exam_id PK
+        string code UK "for example GATE-CS"
+        string name
+    }
+    EXAM_SUBJECTS {
+        int exam_id PK, FK
+        int subject_id PK, FK
+    }
+    STUDY_ROOMS {
+        uuid room_id PK
+        uuid student_id FK
+        int exam_id FK "exam of this room"
+        string room_name
+        date exam_date
+        decimal daily_study_hours "above 0, max 24"
+        string status "active, paused or completed"
+        timestamp created_at
+    }
+    ROOM_SUBJECTS {
+        uuid room_id PK, FK
+        int subject_id PK, FK
+    }
+    SUBJECTS {
+        int subject_id PK
+        string code UK
+        string name
+    }
+    TOPICS {
+        int topic_id PK
+        int subject_id FK
+        int parent_topic_id FK "empty for main topics"
+        string name
+    }
+    QUESTIONS {
+        uuid question_id PK
+        int topic_id FK
+        int exam_id FK "exam whose marking applies"
+        string source_paper "optional"
+        int exam_year "optional"
+        int question_number "optional"
+        boolean is_active
+    }
+    QUESTION_VERSIONS {
+        uuid version_id PK
+        uuid question_id FK
+        int version_no "unique per question"
+        string question_type "MCQ, MSQ or NAT"
+        text question_text
+        string image_path "optional"
+        decimal marks "depends on the exam"
+        decimal negative_marks
+        string difficulty "easy, medium, hard"
+        decimal nat_min "NAT only"
+        decimal nat_max "NAT only"
+        text explanation "optional"
+        timestamp created_at
+    }
+    QUESTION_OPTIONS {
+        uuid option_id PK
+        uuid version_id FK
+        string label "A, B, C, D"
+        text option_text
+        string image_path "optional"
+        boolean is_correct "never send before submit"
+    }
+    QUIZZES {
+        uuid quiz_id PK
+        uuid room_id FK
+        uuid timetable_id FK "empty for diagnostic"
+        string quiz_type "diagnostic, daily, weekly"
+        date scheduled_date
+        int duration_minutes
+    }
+    QUIZ_QUESTIONS {
+        uuid quiz_id PK, FK
+        uuid version_id PK, FK
+        int position
+    }
+    QUIZ_ATTEMPTS {
+        uuid attempt_id PK
+        uuid quiz_id FK
+        timestamp started_at
+        timestamp submitted_at "empty until submitted"
+        decimal score
+        decimal max_score
+        int time_taken_seconds
+    }
+    ATTEMPT_ANSWERS {
+        uuid answer_id PK
+        uuid attempt_id FK
+        uuid version_id FK
+        decimal nat_answer "NAT only"
+        boolean is_correct
+        decimal marks_awarded
+        int time_spent_seconds
+    }
+    ANSWER_OPTIONS {
+        uuid answer_id PK, FK
+        uuid option_id PK, FK
+    }
+    TIMETABLES {
+        uuid timetable_id PK
+        uuid room_id FK
+        int version_no "unique per room"
+        date week_start
+        date week_end
+        string status "active or archived"
+        uuid based_on_summary_id FK, UK "empty for first plan"
+        text change_reason
+        timestamp created_at
+    }
+    STUDY_TASKS {
+        uuid task_id PK
+        uuid timetable_id FK
+        int topic_id FK
+        date task_date
+        string task_type "learn or revise"
+        int planned_minutes
+        int actual_minutes
+        string status "pending, done, missed"
+    }
+    TOPIC_MASTERY {
+        uuid room_id PK, FK
+        int topic_id PK, FK
+        decimal mastery_percent
+        string level "weak, moderate, strong"
+        timestamp updated_at
+    }
+    MASTERY_HISTORY {
+        uuid history_id PK
+        uuid room_id FK
+        int topic_id FK
+        uuid attempt_id FK
+        decimal mastery_percent
+        string level
+        timestamp recorded_at
+    }
+    WEEKLY_SUMMARIES {
+        uuid summary_id PK
+        uuid timetable_id FK, UK "one per week"
+        decimal average_score_percent
+        int planned_minutes
+        int actual_minutes
+        decimal completion_percent
+        text remarks
+        timestamp created_at
+    }
