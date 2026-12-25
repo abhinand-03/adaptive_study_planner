@@ -17,10 +17,29 @@ Get-ChildItem .\migrations\*.sql | Sort-Object Name | ForEach-Object {
 # 2. Load dummy data (2 students, 2 exams, Aarav with 2 active rooms, 20 questions)
 psql $env:DATABASE_URL -v ON_ERROR_STOP=1 -f .\seeds\001_dummy_data.sql
 
-# 3. Run test suites (both execute inside BEGIN ... ROLLBACK)
+# 3. Run test suites (all execute inside BEGIN ... ROLLBACK)
 psql $env:DATABASE_URL -v ON_ERROR_STOP=1 -f .\tests\01_constraint_and_isolation_tests.sql
 psql $env:DATABASE_URL -v ON_ERROR_STOP=1 -f .\tests\02_scoring_and_versioning_tests.sql
+psql $env:DATABASE_URL -v ON_ERROR_STOP=1 -f .\tests\03_rls_isolation_tests.sql
 ```
+
+---
+
+## Row-Level Security (RLS) & Auth Contract
+
+Migration `010_rls_room_isolation.sql` enforces private student rooms at the PostgreSQL layer using `current_student_id()` (reads `app.current_student_id`, **fails closed** to `NULL` = 0 rows if unset). Both `app_client_ro` and `app_backend_rw` are explicitly set to `NOBYPASSRLS` and must not own the tables.
+
+- **Register (pre-login):** `SELECT * FROM register_student($1, $2, $3, $4, $5, $6);` (`app_backend_rw` only; never returns `password_hash`).
+- **Login (pre-login):** `SELECT * FROM get_student_for_login($1);` (`app_backend_rw` only; verify password hash in your backend, then issue a stateless JWT — no session table required unless you later adopt server-side DB sessions).
+- **Every authenticated request:**
+  ```sql
+  BEGIN;
+  SET LOCAL ROLE app_backend_rw; -- or connect directly as a NOBYPASSRLS login role in app_backend_rw
+  SET LOCAL app.current_student_id = '<logged-in-student-uuid>';
+  -- Run room/task/quiz/mastery queries here...
+  COMMIT;
+  ```
+- **Protected views & functions:** `v_student_profiles` uses `security_invoker = true`; `v_active_quiz_questions` and `v_attempt_review` filter directly on `sr.student_id = current_student_id()`; `score_attempt()` and `update_mastery_from_attempt()` reject attempts owned by another student.
 
 ---
 
