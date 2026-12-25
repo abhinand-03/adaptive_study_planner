@@ -1,0 +1,1168 @@
+﻿session,section,block,question_number,page,raw_text,question_type,marks,correct_answer,nat_min,nat_max,image_path,verified,is_active,review_note
+CS1,CS,1,1,3,"A binary operation ⊕ on a set of integers is defined as
+2
+2
+y
+x
+y
+x
++
+=
+⊕
+. Which one of the following
+statements is TRUE about ⊕?
+(A) Commutative but not associative
+(B) Both commutative and associative
+(C) Associative but not commutative
+(D) Neither commutative nor associative",MCQ,1,A,,,,no,true,
+CS1,CS,1,2,3,"Suppose p is the number of cars per minute passing through a certain road junction between 5 PM
+and 6 PM, and p has a Poisson distribution with mean 3. What is the probability of observing fewer
+than 3 cars during any given minute in this interval?
+(A) 8/(2e3)
+(B) 9/(2e3)
+(C)  17/(2e3)
+(D)  26/(2e3)",MCQ,1,C,,,,no,true,
+CS1,CS,1,3,3,"Which one of the following does NOT equal
+2
+2
+2
+1
+1
+1
+z
+z
+y
+y
+x
+x
+?
+(A)
+(
+)
+(
+)
+(
+)
+1
+1
+1
+1
+1
+1
+1
+1
+1
++
++
++
++
++
++
+z
+z
+z
+y
+y
+y
+x
+x
+x
+
+(B)
+1
+1
+1
+1
+1
+1
+1
+1
+1
+2
+2
+2
++
++
++
++
++
++
+z
+z
+y
+y
+x
+x
+
+(C)
+2
+1
+0
+0
+2
+2
+2
+2
+z
+z
+z
+y
+z
+y
+y
+x
+y
+x
+−
+−
+−
+−
+
+(D)
+2
+2
+2
+2
+2
+1
+2
+2
+z
+z
+z
+y
+z
+y
+y
+x
+y
+x
++
++
++
++",MCQ,1,A,,,,no,true,
+CS1,CS,1,4,3,"The smallest integer that can be represented by an 8-bit number in 2’s complement form is
+(A) -256
+(B) -128
+(C) -127
+(D) 0",MCQ,1,B,,,,no,true,
+CS1,CS,1,5,3,"In the following truth table, V = 1 if and only if the input is valid.
+
+Inputs
+Outputs
+D0
+D1
+D2
+D3
+X0
+X1
+V
+0
+0
+0
+0
+x
+x
+0
+1
+0
+0
+0
+0
+0
+1
+x
+1
+0
+0
+0
+1
+1
+x
+x
+1
+0
+1
+0
+1
+x
+x
+x
+1
+1
+1
+1
+What function does the truth table represent?
+(A) Priority encoder
+(B) Decoder
+(C) Multiplexer
+(D) Demultiplexer",MCQ,1,A,,,review/GATE_CS_2013/images/q_CS1_CS_05_p3.png,no,true,
+CS1,CS,1,6,3,"Which one of the following is the tightest upper bound that represents the number of swaps
+required to sort n numbers using selection sort?
+(A) O(log n)
+(B) O(n)
+(C) O(n log n)
+(D)  O(n2)",MCQ,1,B,,,,no,true,
+CS1,CS,1,7,3,"Which one of the following is the tightest upper bound that represents the time complexity of
+inserting an object into a binary search tree of n nodes?
+(A) O(1)
+(B) O(log n)
+(C) O(n)
+(D) O(n log n)",MCQ,1,C,,,,no,true,
+CS1,CS,1,8,4,"Consider the languages
+Φ
+=
+1L
+and
+{ }
+a
+L =
+2
+. Which one of the following represents
+1
+2
+1
+L L
+L
+∗
+∗
+U
+?
+(A) {є}
+(B) Φ
+(C)  a*
+(D)  {є, a}",MCQ,1,A,,,review/GATE_CS_2013/images/q_CS1_CS_08_p4_fix.png,no,true,
+CS1,CS,1,9,4,"What is the maximum number of reduce moves that can be taken by a bottom-up parser for a
+grammar with no epsilon- and unit-production (i.e., of type A → є and A → a) to parse a string
+with n tokens?
+(A) n/2
+(B) n-1
+(C)  2n-1
+(D)  2n",MCQ,1,B,,,review/GATE_CS_2013/images/q_CS1_CS_09_p4_fix.png,no,true,
+CS1,CS,1,10,4,"A scheduling algorithm assigns priority proportional to the waiting time of a process. Every process
+starts with priority zero (the lowest priority). The scheduler re-evaluates the process priorities every
+T time units and decides the next process to schedule. Which one of the following is TRUE if the
+processes have no I/O operations and all arrive at time zero?
+(A) This algorithm is equivalent to the first-come-first-serve algorithm.
+(B) This algorithm is equivalent to the round-robin algorithm.
+(C) This algorithm is equivalent to the shortest-job-first algorithm.
+(D) This algorithm is equivalent to the shortest-remaining-time-first algorithm.",MCQ,1,B,,,,no,true,
+CS1,CS,1,11,4,"Match the problem domains in GROUP I with the solution technologies in GROUP II.
+
+GROUP I
+
+GROUP II
+(P) Service oriented computing
+(1) Interoperability
+(Q) Heterogeneous communicating systems
+(2) BPMN
+(R) Information representation
+(3) Publish-find-bind
+(S) Process description
+(4) XML
+(A) P-1, Q-2, R-3, S-4
+(B) P-3, Q-4, R-2, S-1
+(C) P-3, Q-1, R-4, S-2
+(D) P-4, Q-3, R-2, S-1",MCQ,1,C,,,,no,true,
+CS1,CS,1,12,4,"The transport layer protocols used for real time multimedia, file transfer, DNS and email,
+respectively are
+(A) TCP, UDP, UDP and TCP
+(B) UDP, TCP, TCP and UDP
+(C) UDP, TCP, UDP and TCP
+(D) TCP, UDP, TCP and UDP",MCQ,1,C,,,,no,true,
+CS1,CS,1,13,4,"Using public key cryptography, X adds a digital signature σ to message M, encrypts <M, σ>, and
+sends it to Y, where it is decrypted. Which one of the following sequences of keys is used for the
+operations?
+(A) Encryption: X’s private key followed by Y’s private key; Decryption: X’s public key followed
+by Y’s public key
+(B) Encryption: X’s private key followed by Y’s public key; Decryption: X’s public key followed
+by Y’s private key
+(C) Encryption: X’s public key followed by Y’s private key; Decryption: Y’s public key followed
+by X’s private key
+(D) Encryption: X’s private key followed by Y’s public key; Decryption: Y’s private key followed
+by X’s public key",MCQ,1,D,,,,no,true,
+CS1,CS,1,14,5,"Assume that source S and destination D are connected through two intermediate routers labeled R.
+Determine how many times each packet has to visit the network layer and the data link layer during
+a transmission from S to D.
+(A) Network layer – 4 times and Data link layer – 4 times
+(B) Network layer – 4 times and Data link layer – 3 times
+(C) Network layer – 4 times and Data link layer – 6 times
+(D) Network layer – 2 times and Data link layer – 6 times",MCQ,1,C,,,review/GATE_CS_2013/images/q_CS1_CS_14_p5.png,no,true,
+CS1,CS,1,15,5,"An index is clustered, if
+(A) it is on a set of fields that form a candidate key.
+(B) it is on a set of fields that include the primary key.
+(C) the data records of the file are organized in the same order as the data entries of the index.
+(D) the data records of the file are organized not in the same order as the data entries of the index.",MCQ,1,C,,,,no,true,
+CS1,CS,1,16,5,"Three concurrent processes X, Y, and Z execute three different code segments that access and
+update certain shared variables. Process X executes the P operation (i.e., wait) on semaphores
+a, b and c; process Y executes the P operation on semaphores b, c and d; process Z executes the
+P operation on semaphores c, d, and a before entering the respective code segments. After
+completing the execution of its code segment, each process invokes the V operation (i.e., signal) on
+its three semaphores. All semaphores are binary semaphores initialized to one. Which one of the
+following represents a deadlock-free order of invoking the P operations by the processes?
+(A)  X: P(a)P(b)P(c)      Y: P(b)P(c)P(d)      Z: P(c)P(d)P(a)
+(B)  X: P(b)P(a)P(c)      Y: P(b)P(c)P(d)      Z: P(a)P(c)P(d)
+(C)  X: P(b)P(a)P(c)      Y: P(c)P(b)P(d)      Z: P(a)P(c)P(d)
+(D)  X: P(a)P(b)P(c)     Y: P(c)P(b)P(d)       Z: P(c)P(d)P(a)",MCQ,1,B,,,,no,true,
+CS1,CS,1,17,5,"Which of the following statements is/are FALSE?
+
+1. For every non-deterministic Turing machine, there exists an equivalent deterministic
+Turing machine.
+2. Turing recognizable languages are closed under union and complementation.
+3. Turing decidable languages are closed under intersection and complementation.
+4. Turing recognizable languages are closed under union and intersection.
+(A) 1 and 4 only
+(B) 1 and 3 only
+(C)  2 only
+(D)  3 only",MCQ,1,C,,,,no,true,
+CS1,CS,1,18,5,"Which of the following statements are TRUE?
+1.
+The problem of determining whether there exists a cycle in an undirected graph is in P.
+2.
+The problem of determining whether there exists a cycle in an undirected graph is in NP.
+3.
+If a problem A is NP-Complete, there exists a non-deterministic polynomial time algorithm
+
+to solve A.
+(A) 1, 2 and 3
+(B) 1 and 2 only
+(C)  2 and 3 only
+(D) 1 and 3 only",MCQ,1,A,,,,no,true,
+CS1,CS,1,19,6,"What is the time complexity of Bellman-Ford single-source shortest path algorithm on a complete
+graph of n vertices?
+(A) Θ(n2)
+(B) Θ(n2log n)
+(C) Θ(n3)
+(D) Θ(n3log n)",MCQ,1,C,,,,no,true,
+CS1,CS,1,20,6,"In a k-way set associative cache, the cache is divided into v sets, each of which consists of k lines.
+The lines of a set are placed in sequence one after another. The lines in set s are sequenced before
+the lines in set (s+1). The main memory blocks are numbered 0 onwards. The main memory block
+numbered j must be mapped to any one of the cache lines from
+(A) (j mod v) * k  to  (j mod v) * k + (k-1)
+(B) (j mod v)  to  (j mod v) + (k-1)
+(C) (j mod k) to (j mod k) + (v-1)
+(D) (j mod k) * v to (j mod k) * v + (v-1)",MCQ,1,A,,,,no,true,
+CS1,CS,1,21,6,"Which one of the following expressions does NOT represent exclusive NOR of x and y?
+(A)
+y
+x
+xy
+′
+′
++
+
+(B)
+y
+x
+′
+⊕
+
+(C)
+y
+x ⊕
+′
+
+(D)
+y
+x
+′
+⊕
+′",MCQ,1,D,,,,no,true,
+CS1,CS,1,22,6,"Which one of the following functions is continuous at x = 3?
+(A)
+( )
+
+
+
+
+
+
+
+<
++
+>
+−
+=
+=
+3
+if
+,
+3
+3
+3
+if
+,1
+3
+if
+,2
+x
+x
+x
+x
+x
+x
+f
+
+(B)
+( )
+
+≠
+−
+=
+=
+3
+if
+8
+3
+if
+,4
+x
+x
+x
+x
+f
+
+(C)
+( )
+
+>
+−
+≤
++
+=
+3
+if
+4
+3
+if
+,3
+x
+x
+x
+x
+x
+f
+
+(D)
+( )
+3
+if
+,
+27
+1
+3
+≠
+−
+=
+x
+x
+x
+f",MCQ,1,A,,,review/GATE_CS_2013/images/q_CS1_CS_22_p6_fix.png,no,true,
+CS1,CS,1,23,6,"Function f  is known at the following points:
+
+x
+0
+0.3
+0.6
+0.9
+1.2
+1.5
+1.8
+2.1
+2.4
+2.7
+3.0
+f(x)
+0
+0.09
+0.36
+0.81
+1.44
+2.25
+3.24
+4.41
+5.76
+7.29
+9.00
+The value of
+( )
+∫
+3
+0
+dx
+x
+f
+computed using the trapezoidal rule is
+(A)  8.983
+(B) 9.003
+(C) 9.017
+(D) 9.045",MCQ,1,D,,,review/GATE_CS_2013/images/q_CS1_CS_23_p6.png,no,true,
+CS1,CS,1,24,6,"Consider an undirected random graph of eight vertices. The probability that there is an edge
+between a pair of vertices is 1/2. What is the expected number of unordered cycles of length three?
+(A) 1/8
+(B) 1
+(C)  7
+(D)  8",MCQ,1,C,,,,no,true,
+CS1,CS,1,25,6,"Which of the following statements is/are TRUE for undirected graphs?
+P: Number of odd degree vertices is even.
+Q: Sum of degrees of all vertices is even.
+(A) P only
+(B) Q only
+(C) Both P and Q
+(D) Neither P nor Q",MCQ,1,C,,,,no,true,
+CS1,CS,1,26,7,"The line graph L(G) of a simple graph G is defined as follows:
+
+•
+There is exactly one vertex v(e) in L(G) for each edge e in G.
+•
+For any two edges e and e' in G, L(G) has an edge between v(e) and v(e'), if and only if e and e'
+are incident with the same vertex in G.
+
+Which of the following statements is/are TRUE?
+
+(P)    The line graph of a cycle is a cycle.
+(Q)   The line graph of a clique is a clique.
+(R)    The line graph of a planar graph is planar.
+(S)    The line graph of a tree is a tree.
+(A)  P only
+(B)  P and R only
+(C)  R only
+(D)  P, Q and S only",MCQ,2,A,,,,no,true,
+CS1,CS,1,27,7,"What is the logical translation of the following statement?
+“None of my friends are perfect.”
+(A)
+( )
+( )
+(
+)
+x
+P
+x
+F
+x
+¬
+∧
+∃
+
+(B)
+( )
+( )
+(
+)
+x
+P
+x
+F
+x
+∧
+¬
+∃
+
+(C)
+( )
+( )
+(
+)
+x
+P
+x
+F
+x
+¬
+∧
+¬
+∃
+
+(D)
+( )
+( )
+(
+)
+x
+P
+x
+F
+x
+∧
+∃
+¬",MCQ,2,D,,,,no,true,
+CS1,CS,1,28,7,"Consider the following sequence of micro-operations.
+
+MBR ← PC
+MAR ← X
+PC ← Y
+Memory ← MBR
+
+Which one of the following is a possible operation performed by this sequence?
+(A) Instruction fetch
+(B) Operand fetch
+(C) Conditional branch
+(D) Initiation of interrupt service",MCQ,2,D,,,,no,true,
+CS1,CS,1,29,7,"Consider a hard disk with 16 recording surfaces (0-15) having 16384 cylinders (0-16383) and each
+cylinder contains 64 sectors (0-63). Data storage capacity in each sector is 512 bytes. Data are
+organized cylinder-wise and the addressing format is <cylinder no., surface no., sector no.>. A file
+of size 42797 KB is stored in the disk and the starting disk location of the file is <1200, 9, 40>.
+What is the cylinder number of the last sector of the file, if it is stored in a contiguous manner?
+(A) 1281
+(B) 1282
+(C)  1283
+(D)  1284",MCQ,2,D,,,,no,true,
+CS1,CS,1,30,7,"The number of elements that can be sorted in Θ(log n) time using heap sort is
+(A) Θ(1)
+(B) Θ(
+)
+n
+log
+
+(C) Θ
+
+
+
+
+
+
+n
+n
+log
+log
+log
+
+(D) Θ(log n)",MCQ,2,C,,,review/GATE_CS_2013/images/q_CS1_CS_30_p7_fix.png,no,true,
+CS1,CS,1,31,8,"Consider the following function:
+
+int unknown(int n){
+int i, j, k=0;
+for (i=n/2; i<=n; i++)
+for (j=2; j<=n; j=j*2)
+k = k + n/2;
+return (k);
+}
+The return value of the function is
+(A) Θ(n2)
+(B) Θ(n2log n)
+(C)  Θ(n3)
+(D)  Θ(n3logn)",MCQ,2,B,,,,no,true,
+CS1,CS,1,32,8,"Consider the following languages.
+
+{
+}
+0
+,
+,
+|
+0
+1
+0
+1
+≥
+=
+r
+q
+p
+L
+r
+q
+p
+
+{
+}
+r
+p
+r
+q
+p
+L
+r
+q
+p
+≠
+≥
+=
+,0
+,
+,
+|
+0
+1
+0
+2
+
+Which one of the following statements is FALSE?
+(A)  L2 is context-free.
+(B)  L1∩ L2 is context-free.
+(C)  Complement of L2 is recursive.
+(D)  Complement of L1 is context-free but not regular.",MCQ,2,D,,,,no,true,
+CS1,CS,1,33,8,"Consider the DFA A given below.
+
+Which of the following are FALSE?
+1. Complement of L(A) is context-free.
+2. L(A) = L((11*0+0)(0 + 1)*0*1*)
+3. For the language accepted by A, A is the minimal DFA.
+4. A accepts all strings over {0, 1} of length at least 2.
+(A) 1 and 3 only
+(B) 2 and 4 only
+(C)  2 and 3 only
+(D)  3 and 4 only",MCQ,2,D,,,review/GATE_CS_2013/images/q_CS1_CS_33_p8.png,no,true,
+CS1,CS,1,34,8,"A shared variable x, initialized to zero, is operated on by four concurrent processes W, X, Y, Z as
+follows. Each of the processes W and X reads x from memory, increments by one, stores it to
+memory, and then terminates. Each of the processes Y and Z reads x from memory, decrements by
+two, stores it to memory, and then terminates. Each process before reading x invokes the P
+operation (i.e., wait) on a counting semaphore S and invokes the V operation (i.e., signal) on the
+semaphore S after storing x to memory. Semaphore S is initialized to two. What is the maximum
+possible value of x after all processes complete execution?
+(A)  –2
+(B)  –1
+(C)  1
+(D)  2",MCQ,2,D,,,,no,true,
+CS1,CS,1,35,9,"Consider the following relational schema.
+Students(rollno: integer, sname: string)
+Courses(courseno: integer, cname: string)
+Registration(rollno: integer, courseno: integer, percent: real)
+Which of the following queries are equivalent to this query in English?
+“Find the distinct names of all students who score more than 90% in the course numbered 107”
+(I)   SELECT DISTINCT S.sname
+FROM Students as S, Registration as R
+WHERE R.rollno=S.rollno AND R.courseno=107 AND R.percent >90
+(II)   ∏sname(σcourseno=107 ∧ percent>90 (Registration ⋈ Students))
+(III) {T | ∃S∈Students, ∃R∈Registration ( S.rollno=R.rollno ∧
+R.courseno=107 ∧ R.percent>90 ∧T.sname=S.sname)}
+(IV) {<SN> | ∃SR∃RP ( <SR, SN>∈Students ∧ <SR, 107, RP>∈Registration ∧ RP>90)}
+(A) I, II, III and IV
+(B) I, II and III only
+(C) I, II and IV only
+(D) II, III and IV only",MCQ,2,A,,,,no,true,
+CS1,CS,1,36,9,"Determine the maximum length of the cable (in km) for transmitting data at a rate of 500 Mbps in
+an Ethernet LAN with frames of size 10,000 bits. Assume the signal speed in the cable to be
+2,00,000 km/s.
+(A) 1
+(B) 2
+(C)  2.5
+(D)  5",MCQ,2,B,,,,no,true,
+CS1,CS,1,37,9,"In an IPv4 datagram, the M bit is 0, the value of HLEN is 10, the value of total length is 400 and
+the fragment offset value is 300. The position of the datagram, the sequence numbers of the first
+and the last bytes of the payload, respectively are
+(A) Last fragment, 2400 and 2789
+
+(B) First fragment, 2400 and 2759
+(C) Last fragment, 2400 and 2759
+(D) Middle fragment, 300 and 689",MCQ,2,C,,,,no,true,
+CS1,CS,1,38,9,"The following figure represents access graphs of two modules M1 and M2. The filled circles
+represent methods and the unfilled circles represent attributes. If method m is moved to module M2
+keeping the attributes where they are, what can we say about the average cohesion and coupling
+between modules in the system of two modules?
+(A) There is no change.
+(B) Average cohesion goes up but coupling is reduced.
+(C) Average cohesion goes down and coupling also reduces.
+(D) Average cohesion and coupling increase.",MCQ,2,A,,,review/GATE_CS_2013/images/q_CS1_CS_38_p9.png,no,true,
+CS1,CS,1,39,10,"A certain computation generates two arrays a and b such that a[i]=f(i)for 0 ≤ i < n and
+b[i] = g (a[i] )for 0 ≤ i < n. Suppose this computation is decomposed into two concurrent processes
+X and Y such that X computes the array a and Y computes the array b. The processes employ two
+binary semaphores R and S, both initialized to zero. The array a is shared by the two processes. The
+structures of the processes are shown below.
+
+Process X:
+private i;
+for (i=0; i<n; i++) {
+a[i] = f(i);
+ExitX(R, S);
+}
+
+Process Y:
+private i;
+for (i=0; i<n; i++) {
+EntryY(R, S);
+b[i] = g(a[i]);
+}
+
+Which one of the following represents the CORRECT implementations of ExitX and EntryY?
+(A)
+ExitX(R, S) {
+P(R);
+V(S);
+}
+EntryY(R, S) {
+P(S);
+V(R);
+}
+(B)
+ExitX(R, S) {
+V(R);
+V(S);
+}
+EntryY(R, S) {
+P(R);
+P(S);
+}
+(C)
+ExitX(R, S) {
+P(S);
+V(R);
+}
+EntryY(R, S) {
+V(S);
+P(R);
+}
+(D)
+ExitX(R, S) {
+V(R);
+P(S);
+}
+EntryY(R, S) {
+V(S);
+P(R);
+}",MCQ,2,C,,,,no,true,
+CS1,CS,1,40,10,"Consider the following two sets of LR(1) items of an LR(1) grammar.
+
+X → c.X, c/d
+X → .cX, c/d
+X → .d, c/d
+X → c.X, $
+X → .cX, $
+X → .d, $
+Which of the following statements related to merging of the two sets in the corresponding LALR
+parser is/are FALSE?
+1. Cannot be merged since look aheads are different.
+2. Can be merged but will result in S-R conflict.
+3. Can be merged but will result in R-R conflict.
+4. Cannot be merged since goto on c will lead to two different sets.
+(A) 1 only
+(B) 2 only
+(C) 1 and 4 only
+(D)  1, 2, 3 and 4",MCQ,2,D,,,,no,true,
+CS1,CS,1,41,10,"Which of the following is/are undecidable?
+
+1. G is a CFG. Is L(G) = Φ?
+2. G is a CFG. Is L(G) = ∑*?
+3. M is a Turing machine. Is L(M) regular?
+4. A is a DFA and N is an NFA. Is L(A) = L(N)?
+(A) 3 only
+(B) 3 and 4 only
+(C)  1, 2 and 3 only
+(D)  2 and 3 only",MCQ,2,D,,,,no,true,
+CS1,CS,1,42,11,"What is the return value of f(p,p), if the value of p is initialized to 5 before the call? Note that
+the first parameter is passed by reference, whereas the second parameter is passed by value.
+
+int f (int &x, int c) {
+c = c - 1;
+if (c==0) return 1;
+x = x + 1;
+return f(x,c) * x;
+}
+(A) 3024
+(B) 6561
+(C) 55440
+(D) 161051",MCQ,2,,,,,no,false,MTA / Marks to All (Marks to All)
+CS1,CS,1,43,11,"The preorder traversal sequence of a binary search tree is 30, 20, 10, 15, 25, 23, 39, 35, 42. Which
+one of the following is the postorder traversal sequence of the same tree?
+(A) 10, 20, 15, 23, 25, 35, 42, 39, 30
+(B) 15, 10, 25, 23, 20, 42, 35, 39, 30
+(C) 15, 20, 10, 23, 25, 42, 35, 39, 30
+(D) 15, 10, 23, 25, 20, 35, 42, 39, 30",MCQ,2,D,,,,no,true,
+CS1,CS,1,44,11,"Consider the following operation along with Enqueue and Dequeue operations on queues, where
+k is a global parameter.
+MultiDequeue(Q){
+m = k
+while (Q is not empty) and (m > 0) {
+Dequeue(Q)
+m = m – 1
+}
+}
+What is the worst case time complexity of a sequence of n queue operations on an initially empty
+queue?
+(A) Θ(n)
+(B) Θ(n + k)
+(C) Θ(nk)
+(D) Θ(n2)",MCQ,2,A,,,,no,true,
+CS1,CS,1,45,11,"Consider an instruction pipeline with five stages without any branch prediction: Fetch Instruction
+(FI), Decode Instruction (DI), Fetch Operand (FO), Execute Instruction (EI) and Write Operand
+(WO). The stage delays for FI, DI, FO, EI and WO are 5 ns, 7 ns, 10 ns, 8 ns and 6 ns, respectively.
+There are intermediate storage buffers after each stage and the delay of each buffer is 1 ns. A
+program consisting of 12 instructions I1, I2, I3, …, I12 is executed in this pipelined processor.
+Instruction I4 is the only branch instruction and its branch target is I9. If the branch is taken during
+the execution of this program, the time (in ns) needed to complete the program is
+(A) 132
+(B) 165
+(C)  176
+(D)  328",MCQ,2,B,,,,no,true,
+CS1,CS,1,46,11,"A RAM chip has a capacity of 1024 words of 8 bits each (1K × 8). The number of 2 × 4 decoders
+with enable line needed to construct a 16K × 16 RAM from 1K × 8 RAM is
+(A) 4
+(B) 5
+(C)  6
+(D)  7",MCQ,2,B,,,,no,true,
+CS1,CS,1,47,11,"Which one of the following is NOT logically equivalent to
+( )
+( )
+(
+)
+β
+α
+z
+y
+x
+∀
+∧
+∀
+∃
+¬
+?
+(A)
+(
+)
+( )
+(
+)
+α
+β
+y
+z
+x
+∀
+→
+¬
+∃
+∀
+
+(B)
+( )
+(
+)
+(
+)
+α
+β
+¬
+∃
+→
+∀
+∀
+y
+z
+x
+
+(C)
+( )
+(
+)
+(
+)
+β
+α
+¬
+∃
+→
+∀
+∀
+z
+y
+x
+
+(D)
+(
+)
+(
+)
+(
+)
+β
+α
+¬
+∃
+→
+¬
+∃
+∀
+z
+y
+x
+Common Data Questions
+
+Common Data for Questions 48 and 49:
+
+The following code segment is executed on a processor which allows only register operands in its
+instructions.  Each instruction can have atmost two source operands and one destination operand. Assume
+that all variables are dead after this code segment.
+
+c = a + b;
+d = c * a;
+e = c + a;
+x = c * c;
+if (x > a) {
+y = a * a;
+}
+else {
+d = d * d;
+e = e * e;
+}",MCQ,2,,,,,no,false,MTA / Marks to All (Marks to All)
+CS1,CS,1,48,12,"Suppose the instruction set architecture of the processor has only two registers. The only allowed
+compiler optimization is code motion, which moves statements from one place to another while
+preserving correctness. What is the minimum number of spills to memory in the compiled code?
+(A) 0
+(B) 1
+(C)  2
+(D)  3",MCQ,2,B,,,,no,true,
+CS1,CS,1,49,12,"What is the minimum number of registers needed in the instruction set architecture of the processor
+to compile this code segment without any spill to memory? Do not apply any optimization other
+than optimizing register allocation.
+(A) 3
+(B) 4
+(C) 5
+(D) 6
+
+Common Data for Questions 50 and 51:
+The procedure given below is required to find and replace certain characters inside an input character string
+supplied in array A.  The characters to be replaced are supplied in array oldc, while their respective
+replacement characters are supplied in array newc. Array A has a fixed length of five characters, while
+arrays oldc and newc contain three characters each. However, the procedure is flawed.
+
+void find_and_replace (char *A, char *oldc, char *newc) {
+for (int i=0; i<5; i++)
+for (int j=0; j<3; j++)
+if (A[i] == oldc[j])  A[i] = newc[j];
+}
+
+The procedure is tested with the following four test cases.
+
+(1)   oldc = “abc”, newc = “dab”                 (2)   oldc = “cde”, newc = “bcd”
+(3)   oldc = “bca”, newc = “cda”                 (4)   oldc = “abc”, newc = “bac”",MCQ,2,B,,,,no,true,
+CS1,CS,1,50,12,"The tester now tests the program on all input strings of length five consisting of characters ‘a’,
+‘b’, ‘c’, ‘d’ and ‘e’ with duplicates allowed. If the tester carries out this testing with the four
+test cases given above, how many test cases will be able to capture the flaw?
+(A) Only one
+(B) Only two
+(C) Only three
+(D) All four",MCQ,2,B,,,,no,true,
+CS1,CS,1,51,12,"If array A is made to hold the string “abcde”, which of the above four test cases will be successful
+in exposing the flaw in this procedure?
+(A)  None
+(B)  2 only
+(C)  3 and 4 only
+(D)  4 only
+Linked Answer Questions
+Statement for Linked Answer Questions 52 and 53:
+
+A computer uses 46-bit virtual address, 32-bit physical address, and a three-level paged page table
+organization. The page table base register stores the base address of the first-level table (T1), which
+occupies exactly one page. Each entry of T1 stores the base address of a page of the second-level table (T2).
+Each entry of T2 stores the base address of a page of the third-level table (T3). Each entry of T3 stores a page
+table entry (PTE). The PTE is 32 bits in size. The processor used in the computer has a 1 MB 16-way set
+associative virtually indexed physically tagged cache. The cache block size is 64 bytes.",MCQ,2,C,,,,no,true,
+CS1,CS,1,52,13,"What is the size of a page in KB in this computer?
+(A) 2
+(B) 4
+(C) 8
+(D) 16",MCQ,2,C,,,,no,true,
+CS1,CS,1,53,13,"What is the minimum number of page colours needed to guarantee that no two synonyms map to
+different sets in the processor cache of this computer?
+(A) 2
+(B) 4
+(C)  8
+(D)  16
+
+Statement for Linked Answer Questions 54 and 55:
+
+Relation R has eight attributes ABCDEFGH. Fields of R contain only atomic values.
+F={CH→G, A→BC, B→CFH, E→A, F→EG} is a set of functional dependencies (FDs) so that F+ is
+exactly the set of FDs that hold for R.",MCQ,2,C,,,,no,true,
+CS1,CS,1,54,13,"How many candidate keys does the relation R have?
+
+(A) 3
+(B) 4
+(C) 5
+(D) 6",MCQ,2,B,,,,no,true,
+CS1,CS,1,55,13,"The relation R is
+
+(A) in 1NF, but not in 2NF.
+(B) in 2NF, but not in 3NF.
+(C) in 3NF, but not in BCNF.
+(D) in BCNF.
+General Aptitude (GA) Questions",MCQ,2,A,,,,no,true,
+CS1,GA,1,56,14,"Which one of the following options is the closest in meaning to the word given below?
+
+Nadir
+(A) Highest
+(B) Lowest
+(C) Medium
+(D) Integration",MCQ,1,B,,,,no,true,
+CS1,GA,1,57,14,"Complete the sentence:
+Universalism is to particularism as diffuseness is to _______________.
+(A) specificity
+(B) neutrality
+(C) generality
+(D) adaptation",MCQ,1,A,,,,no,true,
+CS1,GA,1,58,14,"What will be the maximum sum of 44, 42, 40, ...... ?
+(A) 502
+(B) 504
+(C) 506
+(D) 500",MCQ,1,C,,,,no,true,
+CS1,GA,1,59,14,"Were you a bird, you ___________________ in the sky.
+(A) would fly
+(B) shall fly
+(C) should fly
+(D) shall have flown",MCQ,1,A,,,,no,true,
+CS1,GA,1,60,14,"Choose the grammatically INCORRECT sentence:
+(A) He is of Asian origin.
+(B) They belonged to Africa.
+(C) She is an European.
+(D) They migrated from India to Australia.",MCQ,1,C,,,,no,true,
+CS1,GA,1,61,14,"Find the sum of the expression
+81
+80
+1
+.....
+..........
+4
+3
+1
+3
+2
+1
+2
+1
+1
++
++
++
++
++
++
++
++
+
+(A) 7
+
+(B) 8
+(C) 9
+
+(D) 10",MCQ,2,B,,,,no,true,
+CS1,GA,1,62,14,"Out of all the 2-digit integers between 1 and 100, a 2-digit number has to be selected at random.
+What is the probability that the selected number is not divisible by 7?
+(A) 13/90
+(B) 12/90
+(C) 78/90
+(D) 77/90",MCQ,2,D,,,,no,true,
+CS1,GA,1,63,15,"After several defeats in wars, Robert Bruce went in exile and wanted to commit suicide. Just before
+committing suicide, he came across a spider attempting tirelessly to have its net. Time and again,
+the spider failed but that did not deter it to refrain from making attempts. Such attempts by the
+spider made Bruce curious. Thus, Bruce started observing the near-impossible goal of the spider to
+have the net. Ultimately, the spider succeeded in having its net despite several failures. Such act of
+the spider encouraged Bruce not to commit suicide. And then, Bruce went back again and won
+many a battle, and the rest is history.
+Which one of the following assertions is best supported by the above information?
+(A) Failure is the pillar of success.
+(B) Honesty is the best policy.
+(C) Life begins and ends with adventures.
+(D) No adversity justifies giving up hope.",MCQ,2,D,,,,no,true,
+CS1,GA,1,64,15,"A tourist covers half of his journey by train at 60 km/h, half of the remainder by bus at 30 km/h and
+the rest by cycle at 10 km/h. The average speed of the tourist in km/h during his entire journey is
+(A) 36
+(B) 30
+(C) 24
+(D) 18",MCQ,2,C,,,,no,true,
+CS1,GA,1,65,15,"The current erection cost of a structure is Rs. 13,200. If the labour wages per day increase by 1/5 of
+the current wages and the working hours decrease by 1/24 of the current period, then the new cost
+of erection in Rs. is
+(A) 16,500
+(B) 15,180
+(C) 11,000
+(D) 10,120",MCQ,2,B,,,,no,true,

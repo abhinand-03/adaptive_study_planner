@@ -1,0 +1,14 @@
+# Python virtual environments & caches
+.venv/
+gate_project/.venv/
+__pycache__/
+*.py[cod]
+
+# Local IDE configuration
+.vscode/
+
+# Temporary generated review artifacts
+gate_project/review.html
+gate_project/verification_report.csv
+gate_project/review_changes_log.csv
+gate_project/review_backup/
