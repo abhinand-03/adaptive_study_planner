@@ -1,0 +1,2870 @@
+﻿session,section,block,question_number,page,raw_text,question_type,marks,correct_answer,nat_min,nat_max,image_path,verified,is_active,review_note
+CS1,GA,1,1,6,"Which of the following options is the closest in meaning to the phrase underlined in the sentence
+below?
+
+It is fascinating to see life forms cope with varied environmental conditions.
+(A) adopt to
+(B) adapt to
+(C)  adept in
+(D)  accept with",MCQ,1,B,,,,no,true,
+CS1,GA,1,2,6,"Choose the most appropriate word from the options given below to complete the following
+sentence.
+
+He could not understand the judges awarding her the first prize, because he thought that her
+performance was quite __________.
+(A) superb
+(B) medium
+(C)  mediocre
+(D)  exhilarating",MCQ,1,C,,,,no,true,
+CS1,GA,1,3,6,"In a press meet on the recent scam, the minister said, ""The buck stops here"". What did the minister
+convey by the statement?
+(A) He wants all the money
+(B) He will return the money
+(C) He will assume final responsibility
+(D) He will resist all enquiries",MCQ,1,C,,,,no,true,
+CS1,GA,1,4,6,"If (𝑧𝑧+ 1/𝑧𝑧)2 = 98, compute (𝑧𝑧2 + 1/𝑧𝑧2).",NAT,1,,96,96,,no,true,
+CS1,GA,1,5,6,"The roots of 𝑎𝑎𝑥𝑥2 + 𝑏𝑏𝑏𝑏+ 𝑐𝑐= 0 are real and positive. a, b and c are real. Then 𝑎𝑎𝑥𝑥2 + 𝑏𝑏|𝑥𝑥| + 𝑐𝑐= 0
+has
+(A) no roots
+(B) 2 real roots
+(C) 3 real roots
+(D) 4 real roots",MCQ,1,D,,,,no,true,
+CS1,GA,1,6,6,"The Palghat Gap (or Palakkad Gap), a region about 30 km wide in the southern part of the Western
+Ghats in India, is lower than the hilly terrain to its north and south.  The exact reasons for the
+formation of this gap are not clear. It results in the neighbouring regions of Tamil Nadu getting
+more rainfall from the South West monsoon and the neighbouring regions of Kerala having higher
+summer temperatures.
+
+What can be inferred from this passage?
+(A) The Palghat gap is caused by high rainfall and high temperatures in southern Tamil Nadu and
+Kerala
+(B) The regions in Tamil Nadu and Kerala that are near the Palghat Gap are low-lying
+(C) The low terrain of the Palghat Gap has a significant impact on weather patterns in neighbouring
+parts of Tamil Nadu and Kerala
+(D) Higher summer temperatures result in higher rainfall near the Palghat Gap area
+
+GA07 (GATE 2014)",MCQ,2,C,,,,no,true,
+CS1,GA,1,7,7,"Geneticists say that they are very close to confirming the genetic roots of psychiatric illnesses such
+as depression and schizophrenia, and consequently, that doctors will be able to eradicate these
+diseases through early identification and gene therapy.
+
+On which of the following assumptions does the statement above rely?
+(A) Strategies are now available for eliminating psychiatric illnesses
+(B) Certain psychiatric illnesses have a genetic basis
+(C) All human diseases can be traced back to genes and how they are expressed
+(D) In the future, genetics will become the only relevant field for identifying psychiatric illnesses",MCQ,2,B,,,,no,true,
+CS1,GA,1,8,7,"Round-trip tickets to a tourist destination are eligible for a discount of 10% on the total fare.  In
+addition, groups of 4 or more get a discount of 5% on the total fare.  If the one way single person
+fare is Rs 100, a group of 5 tourists purchasing round-trip tickets will be charged Rs _________.",NAT,2,,850,850,,no,true,
+CS1,GA,1,9,7,"In a survey, 300 respondents were asked whether they own a vehicle or not.  If yes, they were
+further asked to mention whether they own a car or scooter or both. Their responses are tabulated
+below.  What percent of respondents do not own a scooter?
+
+Men
+Women
+Own vehicle
+Car
+40
+34
+Scooter
+30
+20
+Both
+60
+46
+Do not own vehicle
+20
+50",NAT,2,,48,48,"review/GATE_CS1,2,3_2014/images/q_CS1_GA_09_p7.png",no,true,
+CS1,GA,1,10,7,"When a point inside of a tetrahedron (a solid with four triangular surfaces) is connected by straight
+lines to its corners, how many (new) internal planes are created with these lines? _____________
+
+GA07 (GATE 2014)",NAT,2,,6,6,,no,true,
+CS1,CS,2,1,8,"Consider the statement
+
+“Not all that glitters is gold”
+
+Predicate ݈݃݅
+ݐݐ݁ݎݏ(ݔ) is true if ݔ glitters and predicate ݃݋݈݀
+(ݔ) is true if ݔ is gold. Which one of
+the following logical formulae represents the above statement?
+
+(A) ∀ݔ:   ݈݃݅
+ݐݐ݁ݎݏ (ݔ) ⇒¬݃݋݈݀
+(ݔ)
+(B) ∀ݔ:   ݃݋݈݀
+(ݔ) ⇒݈݃݅
+ݐݐ݁ݎݏ(ݔ)
+(C) ∃ݔ:   ݃݋݈݀
+(ݔ) ∧¬ ݈݃݅
+ݐݐ݁ݎݏ(ݔ)
+(D) ∃ݔ:   ݈݃݅
+ݐݐ݁ݎݏ (ݔ) ∧¬ ݃݋݈݀
+(ݔ)",MCQ,1,D,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_01_p8_fix.png",no,true,
+CS1,CS,2,2,8,"Suppose you break a stick of unit length at a point chosen uniformly at random. Then the expected
+length of the shorter stick is ________ .",NAT,1,,0.24,0.27,,no,true,
+CS1,CS,2,3,8,"Let G=(V,E) be a directed graph where V is the set of vertices and E the set of edges. Then which
+one of the following graphs has the same strongly connected components as G ?
+(A) ܩଵ= (ܸ, ܧଵ) where ܧଵ= {(ݑ, ݒ)|(ݑ, ݒ) ∉ܧ}
+(B) ܩଶ= (ܸ, ܧଶ) where ܧଶ= {(ݑ, ݒ)|(ݒ, ݑ) ∈ܧ}
+(C) ܩଷ= (ܸ, ܧଷ) where ܧଷ= {(ݑ, ݒ)|ݐℎ݁ݎ݁݅
+ݏܽ
+݌ܽݐℎ݋݂݈݁݊݃
+ݐℎ≤2݂ݎ݋݉
+ݑ ݐ݋ ݒ ݅݊
+ܧ}
+(D) ܩସ= (ܸସ, ܧ) where ܸସ is the set of vertices in ܩ which are not isolated",MCQ,1,B,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_03_p8_fix.png",no,true,
+CS1,CS,2,4,8,"Consider the following system of equations:
+
+3x + 2y = 1
+4x + 7z = 1
+x + y + z = 3
+x – 2y + 7z = 0
+
+The number of solutions for this system is __________________",NAT,1,,1,1,,no,true,
+CS1,CS,2,5,8,"The value of the dot product of the eigenvectors corresponding to any pair of different eigenvalues
+of a 4-by-4 symmetric positive definite matrix is _____________________.
+
+CS01 (GATE 2014)",NAT,1,,0,0,,no,true,
+CS1,CS,2,6,9,"Let the function ݂
+(ߠ) = ቮ
+sin θ
+cos ߠ
+tan ߠ
+sin(ߨ6
+ൗ)
+cos(ߨ6
+ൗ)
+tan(ߨ6
+ൗ)
+sin(ߨ3
+ൗ)
+cos(ߨ3
+ൗ)
+tan(ߨ3
+ൗ)
+ቮ
+
+where ߠ∈ቂగ
+଺,
+గ
+ଷቃ and ݂′(ߠ) denote the derivative of ݂ with respect to ߠ.  Which of the following
+statements is/are TRUE?
+
+(I)
+There exists ߠ∈ (
+గ
+଺,
+గ
+ଷ) such that ݂′(ߠ) = 0.
+
+(II)
+There exists ߠ∈ (
+గ
+଺,
+గ
+ଷ) such that ݂′(ߠ) ≠0.
+
+(A) I only
+(B) II only
+(C) Both I and II
+(D) Neither I nor II",MCQ,1,C,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_06_p9_fix.png",no,true,
+CS1,CS,2,7,9,"Consider the following Boolean expression for F:
+
+ܨ(ܲ,ܳ
+,ܴ
+,ܵ) =ܲܳ
++ܲതܴܳ
++ܲതܴܳ
+തܵ
+
+The minimal sum-of-products form of F is
+
+(A)   ܲܳ
++ܴܳ
++ܳܵ
+
+(B)   ܲ
++ܳ
++ܴ
++ܵ
+(C)   ܲത+ܳത+ܴത+ܵ̅
+(D)   ܲതܴ
++ܲതܴതܵ
++ܲ",MCQ,1,A,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_07_p9_fix.png",no,true,
+CS1,CS,2,8,9,"The base (or radix) of the number system such that the following equation holds is____________.
+
+312
+20 = 13.1",NAT,1,,5,5,,no,true,
+CS1,CS,2,9,9,"A machine has a 32-bit architecture, with 1-word long instructions. It has 64 registers, each of
+which is 32 bits long.  It needs to support 45 instructions, which have an immediate operand in
+addition to two register operands.  Assuming that the immediate operand is an unsigned integer, the
+maximum value of the immediate operand is ____________.",NAT,1,,16383,16383,,no,true,
+CS1,CS,2,10,9,"Consider the following program in C language:
+
+#include <stdio.h>
+
+main()
+{
+int i;
+int *pi = &i;
+
+scanf(“%d”,pi);
+printf(“%d\n”, i+5);
+}
+
+Which one of the following statements is TRUE?
+(A)   Compilation fails.
+(B)   Execution results in a run-time error.
+(C)   On execution, the value printed is 5 more than the address of variable i.
+(D)   On execution, the value printed is 5 more than the integer value entered.
+CS01 (GATE 2014)
+G",MCQ,1,D,,,,no,true,
+CS1,CS,2,11,10,"Let ܩ
+of De
+(A) Θ",MCQ,1,C,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_11_p10_fix.png",no,true,
+CS1,CS,2,12,10,"Cons
+requi
+value",NAT,1,,1,1,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_12_p10_fix.png",no,true,
+CS1,CS,2,13,10,"Cons
+
+Whic
+
+(A)
+(B)
+(C)
+(D)",MCQ,1,C,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_13_p10.png",no,true,
+CS1,CS,2,14,10,"Let ܲ
+pivot
+[4  1
+(A) ݐ
+(C) ݐ",MCQ,1,C,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_14_p10_fix.png",no,true,
+CS1,CS,2,15,10,"Whic
+(A) T
+(B) T
+(C) T
+(D) T
+
+ܩ be a graph w
+epth First Sea
+Θ(݊)
+sider a rooted
+ired to determ
+e of ܽ
++ 10ܾ
+sider the direc
+ch one of the
+The graph d
+Both PQRS
+Both PSRQ
+PSRQ is theܲ
+be a quickso
+t. Let ݐଵ and
+5  3  2] resp
+ݐଵ = 5
+ݐଵ > ݐଶ
+ch one of the
+The language
+The language
+The language
+The language
+
+with ݊ vertice
+arch on ܩ, wh
+(B) Θ(݊
+d ݊ node binar
+mine the num
+is ________
+cted graph giv
+following is T
+does not have
+and SRQP ar
+and SPRQ ar
+e only topolog
+ort program t
+ݐଶ be the num
+ectively. Whi
+following is T
+ܮ= {ܽ
+௡ܾ
+௡
+ܮ= {ܽ
+௡ | ݊
+ܮ= {ݓ | ݓ ℎ
+ܮ= { ݓݓ | ݓ
+SE
+es and ݉
+edg
+hen ܩ is repre݊
++݉
+)
+ry tree repres
+mber of subtre
+___.
+ven below.
+TRUE?
+any topologi
+re topological
+re topological
+gical ordering
+o sort numbe
+mber of comp
+ich one of the
+TRUE?
+| ݊
+≥0} is re
+݅ݏ݌ݎ݅݉݁
+} is
+ℎܽݏ3݇
++ 1ܾ
+ݓ߳
+Σ∗ݓ݅ݐℎ
+ET-1
+ges. What is th
+esented as an
+(C) Θ(݊
+ଶ
+sented using p
+ees having ex
+
+cal ordering.
+l orderings.
+l orderings.
+g.
+rs in ascendin
+parisons made
+e following ho
+(B) ݐଵ<
+(D) ݐଵ =
+egular.
+s regular. ܾ
+ᇱݏ݂
+݋ݎݏ݋݉݁
+Σ = {0,1}} is
+
+he tightest upp
+adjacency ma
+ଶ)
+pointers.  The
+xactly 4 node
+
+ng order using
+e by ܲ for the
+olds?
+ݐଶ
+ݐଶ ݁݇
+∈Գ ݓ݅ݐℎ
+s regular.
+COMPUT
+per bound on
+atrix?
+(D) Θ(݉
+ଶ)
+e best upper b
+es is ܱ
+(݊
+௔log
+g the first elem
+inputs [1  2
+ℎΣ = {ܽ,ܾ}}
+TER –  CS
+n the running
+)
+bound on the
+g௕݊
+).   Then
+ment as the
+3  4  5] and
+is regular.
+time
+time
+n the
+CS01 (GATE 2014)",MCQ,1,C,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_15_p10_fix.png",no,true,
+CS1,CS,2,16,11,"Consider the finite automaton in the following figure.
+
+What is the set of reachable states for the input string 0011?
+
+(A) {ݍ଴, ݍଵ, ݍଶ}
+(B) {ݍ଴, ݍଵ}
+(C) {ݍ଴, ݍଵ, ݍଶ,ݍଷ}
+(D) {ݍଷ}",MCQ,1,A,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_16_p11.png",no,true,
+CS1,CS,2,17,11,"Which one of the following is FALSE?
+(A) A basic block is a sequence of   instructions where control enters the sequence at the beginning
+and exits at the end.
+(B) Available expression analysis can be used for common subexpression elimination.
+(C) Live variable analysis can be used for dead code elimination.
+(D) ݔ= 4 ∗5 ⇒ݔ= 20  is an example of common subexpression elimination.",MCQ,1,D,,,,no,true,
+CS1,CS,2,18,11,"Match the following:
+
+1) Waterfall model
+a) Specifications can be developed
+incrementally
+
+2) Evolutionary model
+
+b) Requirements compromises are inevitable
+3) Component-based software engineering
+
+c) Explicit recognition of risk
+4) Spiral development
+d) Inflexible partitioning of the project into
+stages
+
+(A) 1-a, 2-b, 3-c, 4-d
+(B) 1-d, 2-a, 3-b, 4-c
+(C) 1-d, 2-b, 3-a, 4-c
+(D) 1-c, 2-a, 3-b, 4-d
+
+ݍ଴
+ݍଵ
+ݍଶ
+ݍଷ
+1
+0,1
+0,1
+0,1
+1
+CS01 (GATE 2014)",MCQ,1,B,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_18_p11_fix.png",no,true,
+CS1,CS,2,19,12,"Suppose a disk has 201 cylinders, numbered from 0 to 200. At some time the disk arm is at cylinder
+100, and there is a queue of disk access requests for cylinders 30, 85, 90, 100, 105, 110, 135 and
+145. If Shortest-Seek Time First (SSTF) is being used for scheduling the disk access, the request for
+cylinder 90 is serviced after servicing ____________ number of requests.",NAT,1,,3,3,,no,true,
+CS1,CS,2,20,12,"Which one of the following is FALSE?
+
+(A)   User level threads are not scheduled by the kernel.
+(B)   When a user level thread is blocked, all other threads of its process are blocked.
+(C)   Context switching between user level threads is faster than context switching between kernel
+level threads.
+(D)   Kernel level threads cannot share the code segment.",MCQ,1,D,,,,no,true,
+CS1,CS,2,21,12,"Consider the relation scheme ܴ
+= (ܧ, ܨ, ܩ, ܪ, ܫ, ܬ, ܭ, ܮ, ܯ,ܰ
+) and the set of functional dependencies
+{{ܧ, ܨ} →{ܩ},  {F} →{ܫ, ܬ}, {ܧ, ܪ} →{ܭ, ܮ}, {ܭ} →{ܯ}, {ܮ} →{ܰ}} on R. What is the key for
+R ?
+
+(A)   {ܧ, ܨ}
+(B)   {ܧ, ܨ, ܪ}
+(C)   {ܧ, ܨ, ܪ, ܭ, ܮ}
+(D)   {ܧ}",MCQ,1,B,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_21_p12_fix.png",no,true,
+CS1,CS,2,22,12,"Given the following statements:
+
+S1: A foreign key declaration can always be replaced by an equivalent check
+assertion in SQL.
+
+S2: Given the table R(a,b,c) where a and b together form the primary key,
+the following is a valid table definition.
+CREATE TABLE S (
+a INTEGER,
+d INTEGER,
+e INTEGER,
+PRIMARY KEY (d),
+FOREIGN KEY (a) references R)
+
+Which one of the following statements is CORRECT?
+(A)  S1 is TRUE and S2 is FALSE.
+
+(B)  Both S1 and S2 are TRUE.
+
+(C) S1 is FALSE and S2 is TRUE.
+
+(D) Both S1 and S2 are FALSE.
+CS01 (GATE 2014)",MCQ,1,D,,,,no,true,
+CS1,CS,2,23,13,"Consider the following three statements about link state and distance vector routing protocols, for a
+large network with 500 network nodes and 4000 links.
+
+[S1] The computational overhead in link state protocols is higher than in distance vector protocols.
+[S2] A distance vector protocol (with split horizon) avoids persistent routing loops, but not a link
+state protocol.
+[S3] After a topology change, a link state protocol will converge faster than a distance vector
+protocol.
+
+Which one of the following is correct about S1, S2, and S3 ?
+(A) S1, S2, and S3 are all true.
+(B) S1, S2, and S3 are all false.
+(C) S1 and S2 are true, but S3 is false.
+(D) S1 and S3 are true, but S2 is false.",MCQ,1,D,,,,no,true,
+CS1,CS,2,24,13,"Which of the following are used to generate a message digest by the network security protocols?
+(P) RSA
+(Q) SHA-1
+(R)  DES
+(S) MD5
+
+(A) P and R only
+(B) Q and R only
+(C) Q and S only
+(D) R and S only",MCQ,1,C,,,,no,true,
+CS1,CS,2,25,13,"Identify the correct order in which the following actions take place in an interaction between a web
+browser and a web server.
+
+1. The web browser requests a webpage using HTTP.
+2. The web browser establishes a TCP connection with the web server.
+3. The web server sends the requested webpage using HTTP.
+4. The web browser resolves the domain name using DNS.
+
+(A) 4,2,1,3
+(B) 1,2,3,4
+(C) 4,1,2,3
+(D) 2,4,1,3",MCQ,1,A,,,,no,true,
+CS1,CS,2,26,13,"Consider a token ring network with a length of 2 km having 10 stations including a monitoring
+station. The propagation speed of the signal is 2 × 10଼ m/s and the token transmission time is
+ignored. If each station is allowed to hold the token for 2 µsec, the minimum time for which the
+monitoring station should wait (in µsec)before assuming that the token is lost is _______.",NAT,2,,28,30,,no,true,
+CS1,CS,2,27,13,"Let the size of congestion window of a TCP connection be 32 KB when a timeout occurs. The round
+trip time of the connection is 100 msec and the maximum segment size used is 2 KB. The time taken
+(in msec) by the TCP connection to get back to 32 KB congestion window is _________.",NAT,2,,1100,1300,,no,true,
+CS1,CS,2,28,13,"Consider a selective repeat sliding window protocol that uses a frame size of 1 KB to send data on a
+1.5 Mbps link with a one-way latency of 50 msec. To achieve a link utilization of 60%, the
+minimum number of bits required to represent the sequence number field is ________.
+
+CS01 (GATE 2014)",NAT,2,,5,5,,no,true,
+CS1,CS,2,29,14,"Consider the following four schedules due to three transactions (indicated by the subscript) using
+read and write on a data item x, denoted by r(x) and w(x) respectively. Which one of them is
+conflict serializable?
+
+(A)  r1(x); r2(x); w1(x); r3(x); w2(x)
+(B)  r2(x);r1(x);w2(x);r3(x);w1(x)
+(C)  r3(x);r2(x);r1(x);w2(x);w1(x)
+(D)  r2(x);w2(x);r3(x);r1(x);w1(x)",MCQ,2,D,,,,no,true,
+CS1,CS,2,30,14,"Given the following two statements:
+
+S1: Every table with two single-valued attributes is in 1NF, 2NF, 3NF
+and BCNF.
+S2: AB→C, D→E, E→C is a minimal cover for the set of functional
+dependencies AB→C, D→E, AB→E, E→C.
+
+Which one of the following is CORRECT?
+
+(A) S1 is TRUE and S2 is FALSE.
+(B) Both S1 and S2 are TRUE.
+(C) S1 is FALSE and S2 is TRUE.
+(D) Both S1 and S2 are FALSE.
+
+CS01 (GATE 2014)",MCQ,2,A,,,,no,true,
+CS1,CS,2,31,15,"An operating system uses the Banker’s algorithm for deadlock avoidance when managing the
+allocation of three resource types X, Y, and Z to three processes P0, P1, and P2. The table given
+below presents the current system state. Here, the Allocation matrix shows the current number of
+resources of each type allocated to each process and the Max matrix shows the maximum number
+of resources of each type required by each process during its execution.
+
+Allocation
+
+Max
+
+X        Y       Z
+X       Y      Z
+P0
+0        0        1
+8        4        3
+P1
+3        2        0
+6        2        0
+P2
+2        1        1
+3        3        3
+
+There are 3 units of type X, 2 units of type Y and 2 units of type Z still available. The system is
+currently in a safe state. Consider the following independent requests for additional resources in the
+current state:
+
+REQ1: P0 requests 0 units of  X, 0 units of  Y and 2 units of  Z
+REQ2: P1 requests 2 units of  X, 0 units of  Y and 0 units of  Z
+
+Which one of the following is TRUE?
+
+(A)    Only REQ1 can be permitted.
+(B)    Only REQ2 can be permitted.
+(C)    Both REQ1 and REQ2 can be permitted.
+(D)    Neither REQ1 nor REQ2 can be permitted.",MCQ,2,B,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_31_p15.png",no,true,
+CS1,CS,2,32,15,"Consider the following set of processes that need to be scheduled on a single CPU. All the times are
+given in milliseconds.
+
+Process Name
+Arrival Time
+Execution Time
+A
+0
+6
+B
+3
+2
+C
+5
+4
+D
+7
+6
+E
+10
+3
+
+Using the shortest remaining time first scheduling algorithm, the average process turnaround time
+(in msec) is ____________________.",NAT,2,,7.2,7.2,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_32_p15.png",no,true,
+CS1,CS,2,33,15,"Assume that there are 3 page frames which are initially empty. If the page reference string is 1, 2, 3,
+4, 2, 1, 5, 3, 2, 4, 6, the number of page faults using the optimal replacement policy is__________.",NAT,2,,7,7,,no,true,
+CS1,CS,2,34,15,"A canonical set of items is given below ܵ
+⟶ܮ. >ܴ
+ܳ
+⟶ܴ
+.
+On input symbol < the set has
+(A) a shift-reduce conflict and a reduce-reduce conflict.
+(B) a shift-reduce conflict but not a reduce-reduce conflict.
+(C) a reduce-reduce conflict but not a shift-reduce conflict.
+(D) neither a shift-reduce nor a reduce-reduce conflict.
+CS01 (GATE 2014)",MCQ,2,D,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_34_p15_fix.png",no,true,
+CS1,CS,2,35,16,"Let ܮ be a language and ܮത be its complement. Which one of the following is NOT a viable
+possibility?
+(A) Neither ܮ nor ܮത is recursively enumerable (r.e.).
+(B) One of ܮ and ܮത is r.e. but not recursive; the other is not r.e.
+(C) Both ܮ and ܮത are r.e. but not recursive.
+(D) Both ܮ and ܮത are recursive.",MCQ,2,C,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_35_p16_fix.png",no,true,
+CS1,CS,2,36,16,"Which of the regular expressions given below represent the following DFA?
+
+I)  0*1(1+00*1)*
+II)  0*1*1+11*0*1
+III) (0+1)*1
+
+(A) I and II only
+(B) I and III only
+(C) II and III only
+(D) I, II, and III",MCQ,2,B,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_36_p16.png",no,true,
+CS1,CS,2,37,16,"There are 5 bags labeled 1 to 5.  All the coins in a given bag have the same weight.  Some bags
+have coins of weight 10 gm, others have coins of weight 11 gm.  I pick 1, 2, 4, 8, 16 coins
+respectively from bags 1 to 5.  Their total weight comes out to 323 gm.  Then the product of the
+labels of the bags having 11 gm coins is ___.
+
+0
+1
+0
+1
+CS01 (GATE 2014)",NAT,2,,12,12,,no,true,
+CS1,CS,2,38,17,"Suppose a polynomial time algorithm is discovered that correctly computes the largest clique in a
+given graph. In this scenario, which one of the following represents the correct Venn diagram of the
+complexity classes P, NP and NP Complete (NPC)?
+
+(A)
+
+(B)
+
+(C)
+
+(D)",MCQ,2,D,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_38_p17.png",no,true,
+CS1,CS,2,39,17,"The minimum number of comparisons required to find the minimum and the maximum of 100
+numbers is _________________.",NAT,2,,147.1,148.1,,no,true,
+CS1,CS,2,40,17,"Consider a hash table with 9 slots.  The hash function is ℎ(݇) =݇݉
+݋݀ 9.  The collisions are
+resolved by chaining.  The following 9 keys are inserted in the order: 5, 28, 19, 15, 20, 33, 12, 17,
+10.  The maximum, minimum, and average chain lengths in the hash table, respectively, are
+
+(A)     3, 0, and 1
+(B)     3, 3, and 3
+(C)     4, 0, and 1
+(D)    3, 0, and 2
+
+NPC
+P
+NP
+P
+NP
+
+NPC
+P=NP=NPC
+NPC
+P=NP
+CS01 (GATE 2014)",MCQ,2,A,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_40_p17_fix.png",no,true,
+CS1,CS,2,41,18,"Consider the following C function in which size is the number of elements in the array E:
+
+int MyX(int *E, unsigned int size)
+{
+int Y = 0;
+int Z;
+int i, j, k;
+
+for(i = 0; i < size; i++)
+Y = Y + E[i];
+
+for(i = 0; i < size; i++)
+for(j = i; j < size; j++)
+{
+Z = 0;
+for(k = i; k <= j; k++)
+Z = Z + E[k];
+if (Z > Y)
+Y = Z;
+}
+return Y;
+}
+
+The value returned by the function MyX is the
+(A)   maximum possible sum of elements in any sub-array of array E.
+(B)   maximum element in any sub-array of array E.
+(C)   sum of the maximum elements in all possible sub-arrays of array E.
+(D)   the sum of all the elements in the array E.",MCQ,2,A,,,,no,true,
+CS1,CS,2,42,18,"Consider the following pseudo code. What is the total number of multiplications to be performed?
+
+D = 2
+for i = 1 to n do
+for j = i to n do
+for k =  j + 1 to n do
+D = D * 3
+(A) Half of the product of the 3 consecutive integers.
+(B) One-third of the product of the 3 consecutive integers.
+(C) One-sixth of the product of the 3 consecutive integers.
+(D) None of the above.",MCQ,2,C,,,,no,true,
+CS1,CS,2,43,18,"Consider a 6-stage instruction pipeline, where all stages are perfectly balanced.Assume that there is
+no cycle-time overhead of pipelining. When an application is executing on this 6-stage pipeline, the
+speedup achieved with respect to non-pipelined execution if 25% of the instructions incur 2
+pipeline stall cycles is ______________________.
+
+CS01 (GATE 2014)
+G",NAT,2,,4,4,,no,true,
+CS1,CS,2,44,19,"An a
+The n
+is bo
+assoc
+
+(A) n",MCQ,2,A,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_44_p19.png",no,true,
+CS1,CS,2,45,19,"Cons
+
+The m
+
+(A)
+(B)  ܲ
+(C)
+(D)",MCQ,2,A,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_45_p19.png",no,true,
+CS1,CS,2,46,19,"The f
+value",NAT,2,,-2,-2,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_46_p19_fix.png",no,true,
+CS1,CS,2,47,19,"A fun݂
+(1)
+
+(A)
+(B)  F
+(C)  T
+(D)",MCQ,2,A,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_47_p19_fix.png",no,true,
+CS1,CS,2,48,19,"Four
+The v
+
+access sequen
+number of un
+ounded above
+ciativity A ≥ k
+n/N
+sider the 4-to-
+minimal sumܲ
+തܳ
++ܴܳ
+ത+ܲܲ
+തܳ
++ܲതܴܳ
+ത+ܲ
+തܴܳ
++ܲതܴܳ
+തܴܲܳ
+ത
+function ݂(ݔ)
+e of ݐ is ____
+nction ݂(ݔ) i
+= 1. Which
+There exists a
+For every ݕ in
+The maximum
+There exists a
+r fair six-sided
+value of  ܺ is
+
+nce of cache b
+nique block ad
+e by k. What
+k exercising l
+(B) 1/N
+-1 multiplexe
+-of-products ܲܳ
+തܴ
++ܴܲܳ
+ത+ܲܳ
+തܴ
++ܴܳ
+ത+ܲܳ
+തܴ
+) = ݔsin ݔ sa
+__.
+s continuous
+one of the fo
+
+a ݕ in the inte
+n the  interva
+m value of the
+a ݕ in the  int
+d dice are rol
+s __________
+SE
+block addresse
+ddresses betw
+is the miss ra
+least-recently
+N
+r with two se
+form of the Bܴ
+ܴ
+
+atisfies the fol
+in the interva
+llowing statem
+erval (0,1)  su
+l (0,1),݂(ݕ)
+e function in
+terval (0,1) su
+led. The prob
+____.
+ET-1
+es is of length
+ween two cons
+atio if the acc
+y-used replace
+(C)  1/A
+lect lines ܵଵ a
+
+Boolean expre
+llowing equat
+al ሾ0,2ሿ. It is k
+ments must b
+
+uch that ݂(ݕ)
+=݂
+(2 −ݕ)
+the interval (
+uch that ݂(ݕ)
+
+bability that th
+
+h N and conta
+secutive acce
+cess sequence
+ement policy?
+and ܵ଴ given b
+ession for the
+tion: ݂
+ᇱᇱ(ݔ) +
+known that ݂(
+be true?
+=݂
+(ݕ+ 1)
+0,2) is 1
+= −݂(2 −ݕ
+he sum of the
+COMPUT
+ains n unique
+sses to the sa
+e is passed th
+?
+(D)  k/n
+below.
+
+output F of th
++݂
+(ݔ) + ݐco
+(0) =݂
+(2) =
+
+ݕ)
+e results being
+TER –  CS
+e block addres
+ame block add
+hrough a cach
+he multiplexe
+os ݔ= 0. The
+= −1 and
+g 22 is   ܺ
+12
+ൗ
+sses.
+dress
+he of
+er is
+296.
+CS01 (GATE 2014)",NAT,2,,10,10,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_48_p19_fix.png",no,true,
+CS1,CS,2,49,20,"A pennant is a sequence of numbers, each number being 1 or 2. An n-pennant is a sequence of
+numbers with sum equal to n. For example, (1,1,2) is a 4-pennant. The set of all possible 1-pennants
+is {(1)}, the set of all possible 2-pennants is {(2), (1,1)}and the set of all 3-pennants is {(2,1),
+(1,1,1), (1,2)}. Note that the pennant (1,2) is not the same as the pennant (2,1).  The number of 10-
+pennants is ______________.",NAT,2,,88.9,89.1,,no,true,
+CS1,CS,2,50,20,"Let ܵ denote the set of all functions  ݂: {0,1}ସ→{0,1}.  Denote by ܰ the number of   functions
+from ܵ to the set  {0,1}. The value of  ݈݋݃ଶ݈
+݋݃ଶܰ
+is ______.",NAT,2,,16,16,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_50_p20_fix.png",no,true,
+CS1,CS,2,51,20,"Consider an undirected graph ܩ where self-loops are not allowed. The vertex set of ܩ  is {(݅,݆): 1 ≤݅
+≤12, 1 ≤݆
+≤12}. There is an edge between (ܽ,ܾ) and (ܿ,݀) if |ܽ−ܿ| ≤1 and |ܾ−݀
+| ≤1.
+The number of edges in this graph is __________.",NAT,2,,506,506,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_51_p20_fix.png",no,true,
+CS1,CS,2,52,20,"An ordered ݊-tuple (݀ଵ,݀
+ଶ, … ,݀
+௡) with ݀ଵ≥݀
+ଶ≥⋯≥݀
+௡ is called graphic if there exists a simple
+undirected graph with ݊ vertices having degrees ݀
+ଵ,݀
+ଶ, … ,݀
+௡ respectively. Which of the following
+6-tuples is NOT graphic?
+(A) (1, 1, 1, 1, 1, 1)
+(B) (2, 2, 2, 2, 2, 2)
+(C) (3, 3, 3, 1, 0, 0)
+(D) (3, 2, 1, 1, 1, 0)",MCQ,2,C,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_52_p20_fix.png",no,true,
+CS1,CS,2,53,20,"Which one of the following propositional logic formulas is TRUE when exactly two of ݌, ݍ, and ݎ
+are TRUE?
+(A) ൫(݌↔ݍ) ∧ݎ൯∨(݌∧ݍ∧ ∼ݎ)
+(B) (∼(݌↔ݍ) ∧ݎ) ∨(݌∧ݍ∧∼ݎ)
+(C) ൫(݌→ݍ) ∧ݎ൯∨(݌∧ݍ∧ ∼ݎ)
+(D) (∼(݌↔ݍ) ∧ݎ) ∧(݌∧ݍ∧∼ݎ)
+
+CS01 (GATE 2014)",MCQ,2,B,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_53_p20_fix.png",no,true,
+CS1,CS,2,54,21,"Given the following schema:
+
+employees(emp-id, first-name, last-name, hire-date,
+dept-id, salary)
+
+departments(dept-id, dept-name, manager-id, location-id)
+
+You want to display the last names and hire dates of all latest hires in their respective departments
+in the location ID 1700. You issue the following query:
+
+SQL>SELECT last-name, hire-date
+FROM employees
+WHERE (dept-id, hire-date) IN
+(SELECT dept-id, MAX(hire-date)
+FROM employees JOIN departments USING(dept-id)
+WHERE location-id = 1700
+GROUP BY dept-id);
+
+What is the outcome?
+(A) It executes but does not give the correct result.
+(B) It executes and gives the correct result.
+(C) It generates an error because of pairwise comparison.
+(D) It generates an error because the GROUP BY clause cannot be used with table joins in a sub-
+query.",MCQ,2,B,,,"review/GATE_CS1,2,3_2014/images/q_CS1_CS_54_p21_fix.png",no,true,
+CS1,CS,2,55,21,"Consider two processors ଵ and ଶ executing the same instruction set. Assume that under identical
+conditions, for the same input, a program running on ଶ takes 25% less time but incurs 20% more
+CPI (clock cycles per instruction) as compared to the program running on ଵ. If the clock frequency
+of ଵ is 1GHz, then the clock frequency of ଶ (in GHz) is _________.",NAT,2,,1.6,1.6,,no,true,
+CS2,GA,3,1,28,"Choose the most appropriate phrase from the options given below to complete the following
+sentence.
+
+India is a post-colonial country because
+(A) it was a former British colony
+(B) Indian Information Technology professionals have colonized the world
+(C) India does not follow any colonial practices
+(D) India has helped other countries gain freedom",MCQ,1,A,,,,no,true,
+CS2,GA,3,2,28,"Who ___________ was coming to see us this evening?
+(A) you said
+(B) did you say
+(C) did you say that
+(D) had you said",MCQ,1,B,,,,no,true,
+CS2,GA,3,3,28,"Match the columns.
+Column 1
+
+Column 2
+1) eradicate
+P) misrepresent
+2) distort
+Q) soak completely
+3) saturate
+R) use
+4) utilize
+S) destroy utterly
+
+(A) 1:S, 2:P, 3:Q, 4:R
+(B) 1:P, 2:Q, 3:R, 4:S
+(C) 1:Q, 2:R, 3:S, 4:P
+(D) 1:S, 2:P, 3:R, 4:Q",MCQ,1,A,,,,no,true,
+CS2,GA,3,4,28,"What is the average of all multiples of 10 from 2 to 198?
+(A) 90
+(B) 100
+(C)  110
+(D)  120",MCQ,1,B,,,,no,true,
+CS2,GA,3,5,28,"The value of ට12 + ඥ12 + √12 + ⋯ is
+(A) 3.464
+(B) 3.932
+(C)  4.000
+(D)  4.444",MCQ,1,C,,,,no,true,
+CS2,GA,3,6,28,"The old city of Koenigsberg, which had a German majority population before World War 2, is now
+called Kaliningrad.  After the events of the war, Kaliningrad is now a Russian territory and has a
+predominantly Russian population. It is bordered by the Baltic Sea on the north and the countries of
+Poland to the south and west and Lithuania to the east respectively.  Which of the statements below
+can be inferred from this passage?
+(A) Kaliningrad was historically Russian in its ethnic make up
+(B) Kaliningrad is a part of Russia despite it not being contiguous with the rest of Russia
+(C) Koenigsberg was renamed Kaliningrad, as that was its original Russian name
+(D) Poland and Lithuania are on the route from Kaliningrad to the rest of Russia
+
+GA08 (GATE 2014)",MCQ,2,B,,,,no,true,
+CS2,GA,3,7,29,"The number of people diagnosed with dengue fever (contracted from the bite of a mosquito) in
+north India is twice the number diagnosed last year. Municipal authorities have concluded that
+measures to control the mosquito population have failed in this region.
+
+Which one of the following statements, if true, does not contradict this conclusion?
+(A) A high proportion of the affected population has returned from neighbouring countries where
+dengue is prevalent
+(B) More cases of dengue are now reported because of an increase in the Municipal Office’s
+administrative efficiency
+(C) Many more cases of dengue are being diagnosed this year since the introduction of a new and
+effective diagnostic test
+(D) The number of people with malarial fever (also contracted from mosquito bites) has increased
+this year",MCQ,2,D,,,,no,true,
+CS2,GA,3,8,29,"If  x is real and |𝑥𝑥2 −2𝑥𝑥+ 3| = 11, then possible values of | −𝑥𝑥3 + 𝑥𝑥2 −𝑥𝑥| include
+(A) 2, 4
+(B) 2, 14
+(C)  4, 52
+(D)  14, 52",MCQ,2,D,,,,no,true,
+CS2,GA,3,9,29,"The ratio of male to female students in a college for five years is plotted in the following line graph.
+If the number of female students doubled in 2009, by what percent did the number of male students
+increase in 2009?",NAT,2,,140,140,"review/GATE_CS1,2,3_2014/images/q_CS2_GA_09_p29.png",no,true,
+CS2,GA,3,10,29,"At what time between 6 𝑎𝑎. 𝑚𝑚.  and 7 𝑎𝑎. 𝑚𝑚. will the minute hand and hour hand of a clock make an
+angle closest to 60°?
+(A) 6: 22 𝑎𝑎. 𝑚𝑚.
+(B) 6: 27 𝑎𝑎. 𝑚𝑚.
+(C) 6: 38 𝑎𝑎. 𝑚𝑚.
+(D) 6: 45 𝑎𝑎. 𝑚𝑚.
+
+GA08 (GATE 2014)",MCQ,2,A,,,"review/GATE_CS1,2,3_2014/images/q_CS2_GA_10_p29.png",no,true,
+CS2,CS,4,1,30,"The security system at an IT office is composed of 10 computers of which exactly four are
+working. To check whether the system is functional, the officials inspect four of the computers
+picked at random (without replacement). The system is deemed functional if at least three of the
+four computers inspected are working.  Let the probability that the system is deemed functional be
+denoted by ݌. Then 100݌= _____________.",NAT,1,,11.85,11.95,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_01_p30_fix.png",no,true,
+CS2,CS,4,2,30,"Each of the nine words in the sentence  ”The quick brown fox jumps over the lazy
+dog” is written on a separate piece of paper. These nine pieces of paper are kept in a box. One of
+the pieces is drawn at random from the box. The expected length of the word drawn is
+_____________. (The answer should be rounded to one decimal place.)",NAT,1,,3.8,3.9,,no,true,
+CS2,CS,4,3,30,"The maximum number of edges in a bipartite graph on 12 vertices  is
+__________________________.",NAT,1,,36,36,,no,true,
+CS2,CS,4,4,30,"If the matrix ܣ is such that
+ܣ= ൥
+2
+−4
+7
+൩ሾ1
+9
+5ሿ
+
+then the determinant of ܣ is equal to ______.",NAT,1,,0,0,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_04_p30_fix.png",no,true,
+CS2,CS,4,5,30,"A non-zero polynomial ݂(ݔ) of degree 3 has roots at ݔ= 1, ݔ= 2 and ݔ= 3.  Which one of the
+following must be TRUE?
+(A) ݂(0)݂(4) < 0
+(B) ݂(0)݂(4) > 0
+(C) ݂(0) + ݂(4) > 0
+(D) ݂(0) + ݂(4) < 0",MCQ,1,A,,,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_05_p30_fix.png",no,true,
+CS2,CS,4,6,30,"The dual of a Boolean function  ܨ(ݔଵ, ݔଶ, … , ݔ௡, +, ∙, ′ ), written as ܨ஽, is the same expression
+as that of F with + and    ⋅    swapped.  F is said to be self-dual if ܨ= ܨ஽. The number of self-dual
+functions with n Boolean variables is
+(A) 2௡
+(B) 2௡ିଵ
+(C) 2ଶ೙
+(D)  2ଶ೙షభ
+
+CS02 (GATE 2014)",MCQ,1,D,,,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_06_p30_fix.png",no,true,
+CS2,CS,4,7,31,"Let ݇
+= 2௡. A circuit is built by giving the output of an ݊
+-bit binary counter as input to an   ݊
+-to-2௡ bit decoder. This circuit is equivalent to a
+
+(A)  ݇-bit binary up counter.
+(B)  ݇-bit binary down counter.
+(C)  ݇-bit ring counter.
+(D)  ݇-bit Johnson counter.",MCQ,1,C,,,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_07_p31_fix.png",no,true,
+CS2,CS,4,8,31,"Consider the equation (123)5 = (x8)y with x and y as unknown. The number of possible solutions is
+_____ .",NAT,1,,3,3,,no,true,
+CS2,CS,4,9,31,"A 4-way set-associative cache memory unit with a capacity of 16 KB is built using a block size of 8
+words. The word length is 32 bits. The size of the physical address space is 4 GB. The number of
+bits for the TAG field is _____",NAT,1,,20,20,,no,true,
+CS2,CS,4,10,31,"Consider the function func shown below:
+
+int func(int num) {
+int count = 0;
+while (num) {
+count++;
+num>>= 1;
+}
+return (count);
+}
+
+The value returned by func(435)is __________.",NAT,1,,9,9,,no,true,
+CS2,CS,4,11,31,"Suppose n and p are unsigned int variables in a C program. We wish to set p to nC3.
+If n is large, which one of the following statements is most likely to set p correctly?
+(A)
+p = n * (n-1) * (n-2) / 6;
+(B)
+p = n * (n-1) / 2 * (n-2) / 3;
+(C)
+p = n * (n-1) / 3 * (n-2) / 2;
+(D)
+p = n * (n-1) * (n-2) / 6.0;
+
+CS02 (GATE 2014)",MCQ,1,B,,,,no,true,
+CS2,CS,4,12,32,"A priority queue is implemented as a Max-Heap. Initially, it has 5 elements. The level-order
+traversal of the heap is:  10, 8, 5, 3, 2. Two new elements 1 and 7 are inserted into the heap in that
+order. The level-order traversal of the heap after the insertion of the elements is:
+(A) 10, 8, 7, 3, 2, 1, 5
+(B) 10, 8, 7, 2, 3, 1, 5
+(C) 10, 8, 7, 1, 2, 3, 5
+(D) 10, 8, 7, 5, 3, 2, 1",MCQ,1,A,,,,no,true,
+CS2,CS,4,13,32,"Which one of the following correctly determines the solution of the recurrence relation with
+T(1) = 1?
+ܶ(݊) = 2ܶቀ
+௡
+ଶቁ+ log݊
+(A) Θ(݊)
+(B) Θ(݊log݊)
+(C)  Θ(݊
+ଶ)
+(D)  Θ(log݊)",MCQ,1,A,,,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_13_p32_fix.png",no,true,
+CS2,CS,4,14,32,"Consider the tree arcs of a BFS traversal from a source node W in an unweighted, connected,
+undirected graph.  The tree T formed by the tree arcs is a data structure for computing
+
+(A)    the shortest path between every pair of vertices.
+(B)     the shortest path from W to every vertex in the graph.
+(C)     the shortest paths from W to only those nodes that are leaves of  T.
+(D)     the longest path in the graph.",MCQ,1,B,,,,no,true,
+CS2,CS,4,15,32,"If L1 = {ܽ௡| ݊
+≥0} and L2= {ܾ௡| ݊
+≥0}, consider
+(I) L1⋅L2 is a regular language
+(II) L1⋅L2 = {ܽ௡ܾ
+௡|݊
+≥0}
+
+Which one of the following is CORRECT?
+
+(A) Only (I)
+(B) Only (II)
+(C) Both (I) and (II)
+(D) Neither (I) nor (II)",MCQ,1,A,,,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_15_p32_fix.png",no,true,
+CS2,CS,4,16,32,"Let  ܣ ≤௠ܤ denotes that language A is mapping reducible (also known as many-to-one reducible)
+to language B. Which one of the following is FALSE?
+(A) If ܣ ≤௠ܤ  and B is recursive then A is recursive.
+(B) If ܣ ≤௠ܤ  and A is undecidable then B is undecidable.
+(C) If ܣ ≤௠ܤ  and B is recursively enumerable then A is recursively enumerable.
+(D) If ܣ ≤௠ܤ  and B is not recursively enumerable then A is not recursively enumerable.
+
+CS02 (GATE 2014)",MCQ,1,D,,,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_16_p32_fix.png",no,true,
+CS2,CS,4,17,33,"Consider the grammar defined by the following production rules, with two operators ∗ and +  ܵ
+⟶ܶ
+∗ܲ
+ܶ
+⟶ܷ
+| ܶ
+∗ܷ
+ܲ
+⟶ܳ
++ܲ
+| ܳ ܳ
+⟶ܫ݀ ܷ
+⟶ܫ݀
+Which one of the following is TRUE?
+
+(A) + is left associative, while ∗ is right associative
+(B) + is right associative, while ∗ is left associative
+(C) Both  + and  ∗  are right associative
+(D) Both  + and  ∗  are left associative",MCQ,1,B,,,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_17_p33_fix.png",no,true,
+CS2,CS,4,18,33,"Which one of the following is NOT performed during compilation?
+
+(A)    Dynamic memory allocation
+(B)    Type checking
+(C)    Symbol table management
+(D)    Inline expansion",MCQ,1,A,,,,no,true,
+CS2,CS,4,19,33,"Which one of the following  is TRUE?
+(A) The requirements document also describes how the requirements that are listed in the document
+are implemented efficiently.
+(B) Consistency and completeness of functional requirements are always achieved in practice.
+(C) Prototyping is a method of requirements validation.
+(D) Requirements review is carried out to find the errors in system design.",MCQ,1,C,,,,no,true,
+CS2,CS,4,20,33,"A FAT (file allocation table) based file system is being used and the total overhead of each entry in
+the FAT is 4 bytes in size. Given a 100 x 106  bytes disk on which the file system is stored and data
+block size is 103 bytes, the maximum size of a file that can be stored on this disk in units of 106
+bytes is ____________.",NAT,1,,99.55,99.65,,no,true,
+CS2,CS,4,21,33,"The maximum number of superkeys for the relation schema R(E,F,G,H) with E as the key is
+_____.
+
+CS02 (GATE 2014)",NAT,1,,8,8,,no,true,
+CS2,CS,4,22,34,"Gi
+Fo
+equ
+
+4
+hich one of
+ormation Pro
+) RIP uses di
+) OSPF uses
+) Both RIP an
+) Both RIP an
+hich one of th
+ssive socket?
+) connect
+) bind
+) listen
+) accept
+the diagram
+ginates from
+o ISPs, are
+ximum possi
+
+ven an instan
+
+or (StudentNa
+ual to _____
+
+the followin
+otocol (RIP)
+istance vecto
+distance vec
+nd OSPF use
+nd OSPF use
+he following
+?
+shown below
+m sender S an
+all point-to-
+ible value of
+nce of the ST
+StudentID
+2345
+1287
+7853
+9876
+8765
+Name, Studen
+___________
+
+ng  is TRUE
+and Open Sh
+or routing and
+ctor routing a
+e link state ro
+e distance ve
+g socket API
+w, L1 is an E
+nd traverses
+-point optica
+f the TTL fie
+TUDENTS r
+Studen
+Shank
+Swati
+Shank
+Swati
+Ganes
+ntAge) to be
+_.
+E about the
+hortest Path
+d OSPF uses
+and RIP uses
+outing
+ector routing
+functions co
+Ethernet LA
+to R, as sho
+al links.  Th
+eld when R re
+relation as sh
+ntName
+kar
+kar
+h
+a key for thi
+
+interior gat
+First (OSPF)
+s link state ro
+link state ro
+onverts an un
+N and L2 is
+own.  The lin
+he initial va
+eceives the d
+hown below:
+StudentEm
+shankar@m
+swati@ee
+shankar@c
+swati@me
+ganesh@c
+s instance, th
+CO
+teway routin
+)?
+outing
+outing
+nconnected a
+a Token-Rin
+nks within e
+alue of the T
+datagram is _
+mail
+Stu
+math
+cse
+ech
+ivil
+he value X sh
+OMPUTER –
+ng protocols
+active TCP so
+ng LAN.  A
+each ISP and
+TTL field i
+___________
+udentAge
+X
+19
+19
+18
+19
+hould NOT b
+–  CS
+– Routing
+ocket into a
+n IP packet
+d across the
+s 32.  The
+__.
+CPI
+9.4
+9.5
+9.4
+9.3
+8.7
+be
+5
+CS02 (GATE 2014)",NAT,1,,19,19,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_22_p34.png",no,true,
+CS2,CS,4,23,34,"Wh
+Info
+(A)
+(B)
+(C)
+(D)",MCQ,1,A,,,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_23_p34_fix.png",no,true,
+CS2,CS,4,24,34,"Wh
+pas
+(A)
+(B)
+(C)
+(D)",MCQ,1,C,,,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_24_p34_fix.png",no,true,
+CS2,CS,4,25,34,"In t
+orig
+two
+max",NAT,1,,26,26,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_25_p34.png",no,true,
+CS2,CS,4,26,35,"Consider the store and forward packet switched network given below. Assume that the bandwidth
+of each link is 106 bytes / sec. A user on host A sends a file of size 103 bytes to host B through
+routers R1 and R2 in  three  different ways. In the first case a single packet containing the complete
+file is transmitted from A to B. In the second case, the file is split into 10 equal parts, and these
+packets are transmitted from A to B. In the third case, the file is split into 20 equal parts and these
+packets are sent from A to B. Each packet contains 100 bytes of header information along with the
+user data. Consider only transmission time and ignore processing, queuing and propagation delays.
+Also assume that there are no errors during transmission. Let T1, T2 and T3 be the times taken to
+transmit the file in the first, second and third case respectively. Which one of the following is
+CORRECT?
+
+(A) T1 < T2 < T3
+(B) T1 > T2 > T3
+(C) T2 = T3, T3 < T1
+(D) T1 = T3, T3 > T2",MCQ,2,D,,,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_26_p35.png",no,true,
+CS2,CS,4,27,35,"An IP machine Q has a path to another IP machine H via three IP routers R1, R2, and R3.
+
+Q—R1—R2—R3—H
+
+H acts as an HTTP server, and Q connects to H via HTTP and downloads a file.  Session layer
+encryption is used, with DES as the shared key encryption protocol.  Consider the following four
+pieces of information:
+
+[I1] The URL of the file downloaded by Q
+[I2] The TCP port numbers at Q and H
+[I3] The IP addresses of Q and H
+[I4] The link layer addresses of Q and H
+
+Which of I1, I2, I3, and I4 can an intruder learn through sniffing at R2 alone?
+
+(A) Only I1 and I2
+(B) Only I1
+(C) Only I2 and I3
+(D) Only I3 and I4
+
+R2
+R1
+B
+A
+CS02 (GATE 2014)",MCQ,2,C,,,,no,true,
+CS2,CS,4,28,36,"A graphical HTML browser resident at a network client machine Q accesses a static HTML
+webpage from a HTTP server S.  The static HTML page has exactly one static embedded image
+which is also at S.  Assuming no caching, which one of the following is correct about the HTML
+webpage loading (including the embedded image)?
+(A)  Q needs to send at least 2 HTTP requests to S, each necessarily in a separate TCP
+connection to server S
+(B)  Q needs to send at least 2 HTTP requests to S, but a single TCP connection to server S is
+sufficient
+(C)  A single HTTP request from Q to S is sufficient, and a single TCP connection between Q
+and S is necessary for this
+(D) A single HTTP request from Q to S is sufficient, and this is possible without any TCP
+connection between Q and S",MCQ,2,B,,,,no,true,
+CS2,CS,4,29,36,"Consider the following schedule S of transactions T1, T2, T3, T4:
+
+T1
+T2
+T3
+T4
+
+Writes(X)
+Commit
+Reads(X)
+
+Writes(Y)
+Reads(Z)
+Commit
+
+Writes(X)
+Commit
+
+Reads(X)
+Reads(Y)
+Commit
+
+Which one of the following statements is CORRECT?
+(A) S is conflict-serializable but not recoverable
+(B) S is not conflict-serializable but is recoverable
+(C) S is both conflict-serializable and  recoverable
+(D) S is neither conflict-serializable nor is it recoverable
+
+CS02 (GATE 2014)",MCQ,2,C,,,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_29_p36.png",no,true,
+CS2,CS,4,30,37,"Consider a join (relation algebra) between relations r(R)and s(S) using the nested loop method.
+There are 3 buffers each of size equal to disk block size, out of which one buffer is reserved for
+intermediate results. Assuming size(r(R))<size(s(S)), the join will have fewer number of
+disk block accesses if
+(A) relation r(R) is in the outer loop.
+(B) relation s(S) is in the outer loop.
+(C) join selection factor between r(R) and s(S) is more than 0.5.
+(D) join selection factor between r(R) and s(S) is less than 0.5.",MCQ,2,A,,,,no,true,
+CS2,CS,4,31,37,"Consider the procedure below for the Producer-Consumer problem which uses semaphores:
+
+semaphore n = 0;
+semaphore s = 1;
+void producer()
+{
+while(true)
+{
+produce();
+semWait(s);
+addToBuffer();
+semSignal(s);
+semSignal(n);
+}
+}
+
+void consumer()
+{
+while(true)
+{
+semWait(s);
+semWait(n);
+removeFromBuffer();
+semSignal(s);
+consume();
+}
+}
+
+Which one of the following is TRUE?
+
+(A)  The producer will be able to add an item to the buffer, but the consumer can never
+consume it.
+(B)     The consumer will remove no more than one item from  the buffer.
+(C)    Deadlock occurs if the consumer succeeds in acquiring semaphore s when the buffer is
+empty.
+(D)     The starting value for the semaphore n must be 1 and not 0 for deadlock-free operation.
+
+CS02 (GATE 2014)",MCQ,2,C,,,,no,true,
+CS2,CS,4,32,38,"Three processes A, B and C each execute a loop of 100 iterations. In each iteration of the loop, a
+process performs a single computation that requires tc CPU milliseconds and then initiates a single
+I/O operation that lasts for tio milliseconds. It is assumed that the computer where the processes
+execute has sufficient number of I/O devices and the OS of the computer assigns different I/O
+devices to each process. Also, the scheduling overhead of the OS is negligible. The processes have
+the following characteristics:
+
+Process id
+tc
+
+tio
+
+A
+100 ms
+500 ms
+B
+350 ms             500 ms
+C
+200 ms
+500 ms
+
+The processes A, B, and C are started at times 0, 5 and 10 milliseconds respectively, in a pure time
+sharing system (round robin scheduling) that uses a time slice of 50 milliseconds. The time in
+milliseconds at which process C would complete its first I/O operation is ___________.",NAT,2,,1000,1000,,no,true,
+CS2,CS,4,33,38,"A computer  has twenty physical page frames which contain pages numbered 101 through 120.
+Now a program accesses the pages numbered 1, 2, …, 100 in that order, and repeats the access
+sequence THRICE. Which one of the following page replacement policies experiences the same
+number of page faults as the optimal page replacement policy for this program?
+(A) Least-recently-used
+(B) First-in-first-out
+(C) Last-in-first-out
+(D) Most-recently-used",MCQ,2,D,,,,no,true,
+CS2,CS,4,34,38,"For a C program accessing X[i][j][k], the following intermediate code is generated by a
+compiler. Assume that the size of an integer is 32 bits and the size of a character is 8 bits.
+
+t0 = i ∗ 1024
+t1 = j ∗ 32
+t2 = k ∗ 4
+t3 = t1 + t0
+t4 = t3 + t2
+t5 = X[t4]
+
+Which one of the following statements about the source code for the C program is CORRECT?
+
+(A)     X is declared as “int X[32][32][8]”.
+(B)     X is declared as “int X[4][1024][32]”.
+(C)     X is declared as “char X[4][32][8]”.
+(D)     X is declared as “char X[32][16][2]”.
+
+CS02 (GATE 2014)",MCQ,2,A,,,,no,true,
+CS2,CS,4,35,39,"Let  < ܯ> be the encoding of a Turing machine as a string over ߑ= {0, 1}. Let
+ܮ = { < ܯ>  |  ܯ݅ݏ ܽ ܶݑݎ݅݊݃
+݉ܽܿ
+ℎ݅݊݁
+ݐℎܽݐܽܿܿ݁
+݌ݐݏܽ
+ݏݐݎ݅݊݃
+݋݂݈݁݊݃
+ݐℎ 2014 }. Then, ܮ is
+
+(A) decidable and recursively enumerable
+(B) undecidable but recursively enumerable
+(C) undecidable and not recursively enumerable
+(D) decidable but not recursively enumerable",MCQ,2,B,,,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_35_p39_fix.png",no,true,
+CS2,CS,4,36,39,"Let ܮଵ= {ݓ ∈{0,1}∗ | ݓ  has at least as many occurrences of (110)’s as (011)’s}.  Let
+ܮଶ= {ݓ ∈{0,1}∗| ݓ has at least as many occurrences of (000)’s as (111)’s}.  Which one of the
+following is TRUE?
+
+(ܣ)  ܮଵ is regular but not ܮଶ
+(B)  ܮଶ is regular but not ܮଵ
+(C)  Both ܮଵ and  ܮଶ are regular
+(D)  Neither ܮଵ nor  ܮଶ are regular",MCQ,2,A,,,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_36_p39_fix.png",no,true,
+CS2,CS,4,37,39,"Consider two strings ܣ= ”ݍ݌ݍݎݎ” and ܤ= ”݌ݍ݌ݎݍݎ݌”. Let ݔ be the length of the longest common
+subsequence (not necessarily contiguous) between ܣ and ܤ and let ݕ be the number of such longest
+common subsequences between ܣ and ܤ. Then ݔ + 10ݕ = ___.",NAT,2,,34,34,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_37_p39_fix.png",no,true,
+CS2,CS,4,38,39,"Suppose P, Q, R, S, T are sorted sequences having lengths 20, 24, 30, 35, 50 respectively.  They are
+to be merged into a single sequence by merging together two sequences at a time.  The number of
+comparisons that will be needed in the worst case by the optimal algorithm for doing this is ____.
+
+CS02 (GATE 2014)",NAT,2,,358,358,,no,true,
+CS2,CS,4,39,40,"Consider the expression tree shown.  Each leaf represents a numerical value, which can either be 0
+or 1.  Over all possible choices of the values at the leaves, the maximum possible value of the
+expression represented by the tree is ___.",NAT,2,,6,6,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_39_p40.png",no,true,
+CS2,CS,4,40,40,"Consider the following function
+
+double f(double x){
+if( abs(x*x – 3) < 0.01) return x;
+else return f(x/2 + 1.5/x);
+}
+
+Give a value q (to 2 decimals) such that f(q) will return q:_____.",NAT,2,,1.72,1.74,,no,true,
+CS2,CS,4,41,40,"Suppose a stack implementation supports an instruction REVERSE, which reverses the order of
+elements on the stack, in addition to the PUSH and POP instructions. Which one of the following
+statements is TRUE with respect to this modified stack?
+(A) A queue cannot be implemented using this stack.
+(B) A queue can be implemented where ENQUEUE takes a single instruction and DEQUEUE takes
+a sequence of two instructions.
+(C) A queue can be implemented where ENQUEUE takes a sequence of three instructions and
+DEQUEUE takes a single instruction.
+(D) A queue can be implemented where both ENQUEUE and DEQUEUE take a single instruction
+each.
+
+−
++
++
++
+−
+−
++
+CS02 (GATE 2014)",MCQ,2,C,,,,no,true,
+CS2,CS,4,42,41,"Consider the C function given below.
+
+int f(int j)
+{
+static int i = 50;
+int k;
+if (i == j)
+{
+printf(“something”);
+k = f(i);
+return 0;
+}
+else return 0;
+}
+
+Which one of the following is TRUE?
+
+(A)    The function returns 0 for all values of j.
+(B)    The function prints the string something for all values of  j.
+(C)    The function returns 0 when j = 50.
+(D)    The function will exhaust the runtime stack or run into an infinite loop when j = 50.",MCQ,2,D,,,,no,true,
+CS2,CS,4,43,41,"In designing a computer’s cache system, the cache block (or cache line) size is an important
+parameter.  Which one of the following statements is correct in this context?
+(A) A smaller block size implies better spatial locality
+(B) A smaller block size implies a smaller cache tag and hence lower cache tag overhead
+(C) A smaller block size implies a larger cache tag and hence lower cache hit time
+(D) A smaller block size incurs a lower cache miss penalty",MCQ,2,D,,,,no,true,
+CS2,CS,4,44,41,"If the associativity of a processor cache is doubled while keeping the capacity and block size
+unchanged, which one of the following is guaranteed to be NOT affected?
+(A) Width of tag comparator
+(B) Width of set index decoder
+(C) Width of way selection multiplexor
+(D) Width of processor to main memory data bus",MCQ,2,D,,,,no,true,
+CS2,CS,4,45,41,"The value of a float type variable is represented using the single-precision 32-bit floating point
+format of IEEE-754 standard that uses 1 bit for sign, 8 bits for biased exponent and 23 bits for
+mantissa. A float type variable X is assigned the decimal value of −14.25. The representation of X
+in hexadecimal notation is
+
+(A)  C1640000H
+(B)  416C0000H
+(C)  41640000H
+(D)  C16C0000H
+
+CS02 (GATE 2014)",MCQ,2,A,,,,no,true,
+CS2,CS,4,46,42,"In the Newton-Raphson method, an initial guess of ݔ଴= 2 is made and the sequence ݔ଴, ݔଵ, ݔଶ…
+is obtained for the function
+0.75ݔଷ – 2ݔଶ – 2ݔ+ 4 = 0
+Consider the statements
+(I)
+ݔଷ = 0.
+(II)
+The method converges to a solution in a finite number of iterations.
+
+Which of the following is TRUE?
+
+(A)  Only I
+(B) Only II
+(C) Both I and II
+(D) Neither I nor II",MCQ,2,A,,,,no,true,
+CS2,CS,4,47,42,"The product of the non-zero eigenvalues of the matrix
+
+ۏ
+ێ
+ێ
+ێ
+ۍ1
+0
+0
+0
+1
+0
+1
+1
+1
+0
+0
+1
+1
+1
+0
+0
+1
+1
+1
+0
+1
+0
+0
+0
+1ے
+ۑ
+ۑ
+ۑ
+ې
+
+is ______.",NAT,2,,6,6,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_47_p42_fix.png",no,true,
+CS2,CS,4,48,42,"The probability that a given positive integer lying between 1 and 100 (both inclusive) is NOT
+divisible by 2, 3 or 5 is ______ .",NAT,2,,0.259,0.261,,no,true,
+CS2,CS,4,49,42,"The number of distinct positive integral factors of 2014 is _________________________
+___________",NAT,2,,8,8,,no,true,
+CS2,CS,4,50,42,"Consider the following relation on subsets of the set ܵ of integers between 1 and 2014.  For two
+distinct subsets ܷ and ܸ of ܵ we say ܷ
+<ܸ
+if the minimum element in the symmetric difference of
+the two sets is in ܷ.
+
+Consider the following two statements:
+ܵ
+1: There is a subset of  ܵ that is larger than every other subset. ܵ
+2: There is a subset of  ܵ that is smaller than every other subset.
+
+Which one of the following is CORRECT?
+
+(A) Both ܵ1 and ܵ2 are true
+(B) ܵ1 is true and ܵ2 is false
+(C) ܵ2 is true and ܵ1 is false
+(D) Neither  ܵ1 nor ܵ2 is true
+
+CS02 (GATE 2014)",MCQ,2,A,,,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_50_p42_fix.png",no,true,
+CS2,CS,4,51,43,A cycle on ݊ vertices is isomorphic to its complement. The value of ݊ is _____.,NAT,2,,5,5,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_51_p43_fix.png",no,true,
+CS2,CS,4,52,43,The number of distinct minimum spanning trees for the weighted graph below is _____,NAT,2,,6,6,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_52_p43.png",no,true,
+CS2,CS,4,53,43,"Which one of the following Boolean expressions is NOT a tautology?
+
+(A) ((ܽ
+⟶ܾ
+) ∧(ܾ
+⟶ܿ)) ⟶(ܽ
+⟶ܿ)
+(B) (ܽ
+⟷ܿ) ⟶(∽ܾ
+⟶(ܽ∧ܿ))
+(C) (ܽ∧ܾ
+∧ܿ) ⟶(ܿ∨ܽ
+)
+(D) ܽ
+⟶(ܾ
+⟶ܽ
+)",MCQ,2,B,,,"review/GATE_CS1,2,3_2014/images/q_CS2_CS_53_p43_fix.png",no,true,
+CS2,CS,4,54,43,"SQL allows duplicate tuples in relations, and correspondingly defines the multiplicity of tuples in
+the result of joins. Which one of the following queries always gives the same answer as the nested
+query shown below:
+
+select * from R where a in (select S.a from S)
+(A) select R.* from R, S where R.a=S.a
+(B) select distinct R.* from R,S where R.a=S.a
+(C) select R.* from R,(select distinct a from S) as S1 where
+R.a=S1.a
+(D) select R.* from R,S where R.a=S.a and is unique R
+CS02 (GATE 2014)",MCQ,2,C,,,,no,true,
+CS2,CS,4,55,44,"Consider a main memory system that consists of 8 memory modules attached to the system bus,
+which is one word wide. When a write request is made, the bus is occupied for 100 nanoseconds
+(ns) by the data, address, and control signals. During the same 100 ns, and for 500 ns thereafter, the
+addressed memory module executes one cycle accepting and storing the data. The (internal)
+operation of different memory modules may overlap in time, but only one request can be on the bus
+at any time. The maximum number of stores (of one word each) that can be initiated in 1
+millisecond is ____________",NAT,2,,10000,10000,,no,true,
+CS3,GA,5,1,51,"While trying to collect an envelope from under the table, Mr. X fell down and
+I                                                         II                           III
+was losing consciousness.
+IV
+Which one of the above underlined parts of the sentence is NOT appropriate?
+(A) I
+(B) II
+(C) III
+(D) IV",MCQ,1,D,,,,no,true,
+CS3,GA,5,2,51,"If she _______________ how to calibrate the instrument, she _______________ done the
+experiment.
+(A) knows, will have
+(B) knew, had
+(C) had known, could have
+(D) should have known, would have",MCQ,1,C,,,,no,true,
+CS3,GA,5,3,51,"Choose the word that is opposite in meaning to the word “coherent”.
+(A) sticky
+(B) well-connected
+(C) rambling
+(D) friendly",MCQ,1,C,,,,no,true,
+CS3,GA,5,4,51,"Which number does not belong in the series below?
+2, 5, 10, 17, 26, 37, 50, 64
+(A) 17
+(B) 37
+(C) 64
+(D) 26",MCQ,1,C,,,,no,true,
+CS3,GA,5,5,51,"The table below has question-wise data on the performance of students in an examination. The
+marks for each question are also listed. There is no negative or partial marking in the examination.
+
+What is the average of the marks obtained by the class in the examination?
+Q No.
+Marks
+Answered
+Correctly
+Answered
+Wrongly
+Not
+Attempted
+1
+2
+21
+17
+6
+2
+3
+15
+27
+2
+3
+2
+23
+18
+3
+(A) 1.34
+(B) 1.74
+(C) 3.02
+(D) 3.91",MCQ,1,C,,,"review/GATE_CS1,2,3_2014/images/q_CS3_GA_05_p51.png",no,true,
+CS3,GA,5,6,51,"A dance programme is scheduled for 10.00 a.m.  Some students are participating in the programme
+and they need to come an hour earlier than the start of the event. These students should be
+accompanied by a parent.  Other students and parents should come in time for the programme.  The
+instruction you think that is appropriate for this is
+(A) Students should come at 9.00 a.m. and parents should come at 10.00 a.m.
+(B) Participating students should come at 9.00 a.m. accompanied by a parent, and other parents
+and students should come by 10.00 a.m.
+(C) Students who are not participating should come by 10.00 a.m. and they should not bring their
+parents.  Participating students should come at 9.00 a.m.
+(D) Participating students should come before 9.00 a.m.  Parents who accompany them should
+come at 9.00 a.m.  All others should come at 10.00 a.m.
+
+GA09 (GATE 2014)",MCQ,2,B,,,,no,true,
+CS3,GA,5,7,52,"By the beginning of the 20th century, several hypotheses were being proposed, suggesting a
+paradigm shift in our understanding of the universe. However, the clinching evidence was provided
+by experimental measurements of the position of a star which was directly behind our sun.
+
+Which of the following inference(s) may be drawn from the above passage?
+
+(i) Our understanding of the universe changes based on the positions of stars
+(ii) Paradigm shifts usually occur at the beginning of centuries
+(iii) Stars are important objects in the universe
+(iv) Experimental evidence was important in confirming this paradigm shift
+
+(A) (i), (ii) and (iv)
+(B) (iii) only
+(C) (i) and (iv)
+(D) (iv) only",MCQ,2,D,,,,no,true,
+CS3,GA,5,8,52,"The Gross Domestic Product (GDP) in Rupees grew at 7% during 2012-2013. For international
+comparison, the GDP is compared in US Dollars (USD) after conversion based on the market
+exchange rate.  During the period 2012-2013 the exchange rate for the USD increased from
+Rs. 50/ USD to Rs. 60/ USD. India’s GDP in USD during the period 2012-2013
+(A) increased by 5 %
+(B) decreased by  13%
+(C) decreased by 20%
+(D) decreased by 11%",MCQ,2,D,,,,no,true,
+CS3,GA,5,9,52,"The ratio of male to female students in a college for five years is plotted in the following line graph.
+If the number of female students in 2011 and 2012 is equal, what is the ratio of male students in
+2012 to male students in 2011?
+
+(A) 1:1
+(B) 2:1
+(C)  1.5:1
+(D)  2.5:1",MCQ,2,C,,,"review/GATE_CS1,2,3_2014/images/q_CS3_GA_09_p52.png",no,true,
+CS3,GA,5,10,52,"Consider the equation: (7526)8 − (Y)8 = (4364)8 , where (X)N stands for X to the base N. Find Y.
+(A) 1634
+(B) 1737
+(C) 3142
+(D) 3162
+
+GA09 (GATE 2014)",MCQ,2,C,,,,no,true,
+CS3,CS,6,1,53,"Consider the following  statements:
+
+P: Good mobile phones are not cheap
+Q: Cheap mobile phones are not good
+
+L: P implies Q
+M: Q implies P
+N: P is equivalent to Q
+
+Which one of the following about L, M, and N is CORRECT?
+
+(A)  Only L is TRUE.
+(B)  Only M is TRUE.
+(C)  Only N is TRUE.
+(D)  L, M and N are TRUE.",MCQ,1,D,,,,no,true,
+CS3,CS,6,2,53,"Let ܺ and ܻ be finite sets and ݂:ܺ
+→ܻ
+be a function. Which one of the following statements is
+TRUE?
+(A)   For any subsets ܣ and ܤ of ܺ, |݂(ܣ∪ܤ)| = |݂(ܣ)| + |݂(ܤ)|
+(B)   For any subsets ܣ and ܤ of ܺ,݂(ܣ∩ܤ) =݂
+(ܣ) ∩݂
+(ܤ)
+(C)   For any subsets ܣ and ܤ of ܺ, |݂(ܣ∩ܤ)| = min {|݂(ܣ)|, |݂(ܤ)|}
+(D)   For any subsets ܵ and ܶ of ܻ, ݂ି
+ଵ(ܵ∩ܶ
+) =݂ି
+ଵ(ܵ) ∩݂ି
+ଵ(ܶ)",MCQ,1,D,,,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_02_p53_fix.png",no,true,
+CS3,CS,6,3,53,"Let ܩ be a group with 15 elements. Let ܮ be a subgroup of ܩ. It is known  that ܮ≠ܩ and that the
+size of  ܮ is at least 4.  The size of  ܮ is __________.",NAT,1,,5,5,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_03_p53_fix.png",no,true,
+CS3,CS,6,4,53,"Which one of the following statements is TRUE about every ݊
+×݊
+matrix with only real
+eigenvalues?
+
+(A)  If the trace of the matrix is positive and the determinant of the matrix is negative, at least one
+of its eigenvalues is negative.
+(B)  If the trace of the matrix is positive, all its eigenvalues are positive.
+(C)  If the determinant of the matrix is positive, all its eigenvalues are positive.
+(D)  If the product of the trace and determinant of the matrix is positive, all its eigenvalues are
+positive.
+
+CS03 (GATE 2014)",MCQ,1,A,,,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_04_p53_fix.png",no,true,
+CS3,CS,6,5,54,"If V1 and V2 are 4-dimensional subspaces of a 6-dimensional vector space V, then the smallest
+possible dimension of  V1 ∩ V2   is ______.",NAT,1,,2,2,,no,true,
+CS3,CS,6,6,54,"If   ׬
+|ݔ sin ݔ|݀ݔ=݇
+ߨ
+ଶగ
+଴
+, then the value of ݇
+is equal to ______ .",NAT,1,,4,4,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_06_p54_fix.png",no,true,
+CS3,CS,6,7,54,"Consider the following minterm expression for F:
+
+ܨ (ܲ,ܳ
+,ܴ
+,ܵ) = ෍0, 2, 5, 7, 8, 10, 13, 15
+
+The minterms 2, 7, 8 and 13 are ‘do not care’ terms. The minimal sum-of-products form for F is
+
+(A)  ܳܵ̅
++ܳതܵ
+(B)  ܳതܵ̅
++ܳܵ
+
+(C)  ܳതܴതܵ̅
++ܳതܴܵ̅
++ܴܳ
+തܵ
++ܴܳܵ
+
+(D)  ܲതܳതܵ̅
++ܲതܳܵ
++ܲܳܵ
++ܲܳ
+തܵ̅",MCQ,1,B,,,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_07_p54_fix.png",no,true,
+CS3,CS,6,8,54,"Consider the following combinational function block involving four Boolean variables x, y, a,
+b  where x, a, b  are inputs and y is the output.
+
+f (x, y, a, b)
+{
+if (x is 1) y = a;
+else y = b;
+}
+
+Which one of the following digital logic blocks is the most suitable for implementing this function?
+(A)   Full adder
+(B)   Priority encoder
+(C)  Multiplexor
+(D)  Flip-flop",MCQ,1,C,,,,no,true,
+CS3,CS,6,9,54,"Consider the following processors (ns stands for nanoseconds). Assume that the pipeline registers
+have zero latency.
+
+P1: Four-stage pipeline with stage latencies 1 ns, 2 ns, 2 ns, 1 ns.
+P2: Four-stage pipeline with stage latencies 1 ns, 1.5 ns, 1.5 ns, 1.5 ns.
+P3: Five-stage pipeline with stage latencies 0.5 ns, 1 ns, 1 ns, 0.6 ns, 1 ns.
+P4: Five-stage pipeline with stage latencies 0.5 ns, 0.5 ns, 1 ns, 1 ns, 1.1 ns.
+
+Which processor has the highest peak clock frequency?
+(A)  P1
+(B)  P2
+(C)  P3
+(D)  P4
+
+CS03 (GATE 2014)",MCQ,1,C,,,,no,true,
+CS3,CS,6,10,55,"Let
+out
+
+(A)
+(B)
+(C)
+
+(D)",MCQ,1,A,,,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_10_p55.png",no,true,
+CS3,CS,6,11,55,"Theܲ
+(ܺ
+___",NAT,1,,7,7,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_11_p55_fix.png",no,true,
+CS3,CS,6,12,55,"Con
+
+The
+
+(A)
+(B)
+(C)
+(D)
+4
+t A be a squa
+tput?
+
+)  The matrix
+)  Transpose
+)  Adding 100
+of A
+)  None of th
+e minimumܺ
+) =ܺ
+ହ+ 4
+____.
+nsider the fo
+e order in wh
+)   SQPTRW
+)   SQPTUW
+)   SQPTWU
+)   SQPTRUW
+
+are matrix o
+C = 10
+for i
+for
+{
+T
+A
+A
+}
+for i
+for
+o
+x A itself
+of the matrix
+0 to the uppe
+e above
+m number
+4 ܺ
+ଷ+ 6 ܺ
++
+llowing root
+hich the node
+WUV
+WRV
+UVR
+WV
+
+f size ݊
+×݊
+00;
+= 1 to n
+j = 1 to
+Temp = A[
+A[i][j]=
+A[j][i] =
+= 1 to n
+j = 1 to
+output (A
+x A
+er diagonal e
+of arithmet
++ 5 for a g
+ted tree with
+es are visited
+. Consider th
+n do
+o n do
+[i][j] +
+A[j][i];
+= Temp –
+n do
+o n do
+A[i][j]);
+elements and
+tic operatio
+given value
+the vertex la
+d during an in
+
+he following
+C;
+
+C;
+
+subtracting
+ons required
+of  ܺ
+, usin
+abeled P as th
+n-order trave
+CO
+g pseudocode
+100 from low
+d to evalu
+ng only one
+he root:
+ersal of the tr
+OMPUTER –
+e. What is th
+wer diagonal
+uate  the
+temporary
+
+ree is
+–  CS
+he expected
+l elements
+polynomial
+variable is
+4
+
+CS03 (GATE 2014)",MCQ,1,A,,,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_12_p55.png",no,true,
+CS3,CS,6,13,56,"Suppose depth first search is executed on the graph below starting at some unknown vertex.
+Assume that a recursive call to visit a vertex is made only after first checking that the vertex
+has not been visited earlier.  Then the maximum possible recursion depth (including the
+initial call)  is  _________.
+
+CS03 (GATE 2014)",NAT,1,,19,19,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_13_p56.png",no,true,
+CS3,CS,6,14,56,"You have an array of n elements. Suppose you implement quicksort by always choosing the central
+element of the array as the pivot. Then the tightest upper bound for the worst case performance is
+(A) ܱ(݊
+ଶ)
+(B) ܱ(݊log݊)
+(C)  Θ(݊log݊)
+(D)  ܱ(݊
+ଷ)",MCQ,1,A,,,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_14_p56_fix.png",no,true,
+CS3,CS,6,15,56,"The length of the shortest string NOT in the language (over Σ = {ܽ,ܾ}) of the following regular
+expression is ______________.
+ܽ
+∗ܾ
+∗(ܾܽ
+)∗ܽ
+∗",NAT,1,,3,3,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_15_p56_fix.png",no,true,
+CS3,CS,6,16,56,"Let Σ be a finite non-empty alphabet and let 2∑∗  be the power set of Σ*.  Which one of the
+following is TRUE?
+
+(A)  Both 2∑∗ and Σ* are countable
+(B) 2∑∗ is countable and Σ* is uncountable
+(C)   2∑∗ is uncountable and Σ* is countable
+(D)   Both 2∑∗ and Σ* are uncountable",MCQ,1,C,,,,no,true,
+CS3,CS,6,17,56,"One of the purposes of using intermediate code in compilers is to
+(A)  make parsing and semantic analysis simpler.
+(B)  improve error recovery and error reporting.
+(C)  increase the chances of reusing the machine-independent code optimizer in other compilers.
+(D)  improve the register allocation.",MCQ,1,C,,,,no,true,
+CS3,CS,6,18,57,"Which of the following statements are CORRECT?
+
+1) Static allocation of all data areas by a compiler makes it impossible to implement recursion.
+2) Automatic garbage collection is essential to implement recursion.
+3) Dynamic allocation of activation records is essential to implement recursion.
+4) Both heap and stack are essential to implement recursion.
+
+(A)  1 and 2 only
+(B)  2 and 3 only
+(C)   3 and 4 only
+(D)   1 and 3 only",MCQ,1,D,,,,no,true,
+CS3,CS,6,19,57,"In the context of modular software design, which one of the following combinations is desirable?
+
+(A)   High cohesion and high coupling
+(B)   High cohesion and low coupling
+(C)   Low cohesion and high coupling
+(D)   Low cohesion and low coupling",MCQ,1,B,,,,no,true,
+CS3,CS,6,20,57,"A system uses 3 page frames for storing process pages in main memory. It uses the Least Recently
+Used (LRU) page replacement policy. Assume that all the page frames are initially empty. What is
+the total number of page faults that will occur while processing the page reference string given
+below?
+4,  7,  6,  1,  7,  6,  1,  2,  7,  2",NAT,1,,6,6,,no,true,
+CS3,CS,6,21,57,"What is the optimized version of the relation algebra expression ߨ஺ଵ(ߨ஺ଶ(ߪிଵ(ߪிଶ(ݎ)))), where
+ܣ1, ܣ2 are sets of attributes in ݎ with ܣ1 ⊂ܣ2 and ܨ1, ܨ2 are Boolean expressions based on the
+attributes in ݎ?
+(A)   ߨ஺ଵ(ߪ(ிଵ⋀ிଶ)(ݎ))
+(B)   ߨ஺ଵ(ߪ(ிଵ⋁ிଶ)(ݎ))
+(C)   ߨ஺ଶ(ߪ(ிଵ⋀ிଶ)(ݎ))
+(D)   ߨ஺ଶ(ߪ(ிଵ⋁ிଶ)(ݎ))",MCQ,1,A,,,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_21_p57_fix.png",no,true,
+CS3,CS,6,22,57,"A prime attribute of a relation scheme ܴ is an attribute that appears
+
+(A)    in all candidate keys of  ܴ.
+(B)    in some candidate key of  ܴ.
+(C)    in a foreign key of  ܴ.
+(D)    only in the primary key of  ܴ.
+
+CS03 (GATE 2014)",MCQ,1,B,,,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_22_p57_fix.png",no,true,
+CS3,CS,6,23,58,"In the following pairs of OSI protocol layer/sub-layer and its functionality, the INCORRECT pair
+is
+
+(A)   Network layer and Routing
+(B)   Data Link Layer and Bit synchronization
+(C)   Transport layer and End-to-end process communication
+(D)   Medium Access Control sub-layer and Channel sharing",MCQ,1,B,,,,no,true,
+CS3,CS,6,24,58,"A bit-stuffing based framing protocol uses an 8-bit delimiter pattern of 01111110. If the output
+bit-string after stuffing is 01111100101, then the input bit-string is
+
+(A)          0111110100
+(B)          0111110101
+(C)          0111111101
+(D)          0111111111",MCQ,1,B,,,,no,true,
+CS3,CS,6,25,58,"Host A (on TCP/IP v4 network A) sends an IP datagram D to host B (also on TCP/IP v4 network
+B). Assume that no error occurred during the transmission of D. When D reaches B, which of the
+following IP header field(s) may be different from that of the original datagram D?
+(i) TTL
+(ii) Checksum
+(iii) Fragment Offset
+
+(A)   (i) only
+(B)   (i) and (ii) only
+(C)   (ii) and (iii) only
+(D)   (i), (ii) and (iii)",MCQ,1,D,,,,no,true,
+CS3,CS,6,26,58,"An IP router implementing Classless Inter-domain Routing (CIDR) receives a packet with address
+131.23.151.76. The router’s routing table has the following entries:
+
+Prefix
+Output Interface
+Identifier
+131.16.0.0/ 12
+3
+131.28.0.0/ 14
+5
+131.19.0.0/ 16
+2
+131.22.0.0/ 15
+1
+
+The identifier of the output interface on which this packet will be forwarded is  ______.
+
+CS03 (GATE 2014)",NAT,2,,1,1,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_26_p58.png",no,true,
+CS3,CS,6,27,59,"Every host in an IPv4 network has a 1-second resolution real-time clock with battery backup. Each
+host needs to generate up to 1000 unique identifiers per second. Assume that each host has a
+globally unique IPv4 address. Design a 50-bit globally unique ID for this purpose. After what
+period (in seconds) will the identifiers generated by a host wrap around?",NAT,2,,256,256,,no,true,
+CS3,CS,6,28,59,"An IP router with a Maximum Transmission Unit (MTU) of 1500 bytes has received an IP packet
+of size 4404 bytes with an IP header of length 20 bytes. The values of the  relevant fields in the
+header of the third IP fragment  generated by the router for this packet are
+
+(A)   MF bit: 0, Datagram Length: 1444; Offset: 370
+(B)   MF bit: 1, Datagram Length: 1424; Offset: 185
+(C)   MF bit: 1, Datagram Length: 1500; Offset: 370
+(D)   MF bit: 0, Datagram Length: 1424; Offset: 2960",MCQ,2,A,,,,no,true,
+CS3,CS,6,29,59,"Consider the transactions T1, T2, and T3 and the schedules S1 and S2 given below.
+
+T1: r1(X); r1(Z); w1(X); w1(Z)
+T2: r2(Y); r2(Z); w2(Z)
+T3: r3(Y); r3(X); w3(Y)
+
+S1: r1(X); r3(Y); r3(X); r2(Y); r2(Z); w3(Y); w2(Z); r1(Z); w1(X); w1(Z)
+S2: r1(X); r3(Y); r2(Y); r3(X); r1(Z); r2(Z); w3(Y); w1(X); w2(Z); w1(Z)
+
+Which one of the following statements about the schedules is TRUE?
+(A)         Only S1 is conflict-serializable.
+(B)         Only S2 is conflict-serializable.
+(C)         Both S1 and S2 are conflict-serializable.
+(D)         Neither S1 nor S2 is conflict-serializable.",MCQ,2,A,,,,no,true,
+CS3,CS,6,30,59,"Consider the relational schema given below, where eId of the relation dependent is a foreign
+key referring to empId of the relation employee. Assume that every employee has at least one
+associated dependent in the dependent relation.
+employee (empId, empName, empAge)
+dependent(depId, eId, depName, depAge)
+
+Consider the following relational algebra query:
+
+∏empId(employee)-∏empId(employee⋈(empId = eID)∧(empAge  ≤ depAge)dependent)
+
+The above query evaluates to the set of empIds of employees whose age is greater than that of
+(A)       some dependent.
+(B)       all dependents.
+(C)       some of his/her dependents.
+(D)       all of his/her dependents.
+
+CS03 (GATE 2014)",MCQ,2,D,,,,no,true,
+CS3,CS,6,31,60,"A system contains three programs and each requires three tape units for its operation. The
+minimum number of tape units which the system must have such that deadlocks never arise
+is _________.",NAT,2,,7,7,,no,true,
+CS3,CS,6,32,60,"An operating system uses shortest remaining time first scheduling algorithm for pre-emptive
+scheduling of processes. Consider the following set of processes with their arrival times and CPU
+burst times (in milliseconds):
+
+Process
+Arrival Time
+Burst Time
+P1
+0
+12
+P2
+2
+4
+P3
+3
+6
+P4
+8
+5
+
+The average waiting time (in milliseconds) of the processes is _________.",NAT,2,,5.5,5.5,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_32_p60.png",no,true,
+CS3,CS,6,33,60,"Consider a paging hardware with a TLB. Assume that the entire page table and all the pages are  in
+the physical memory. It takes 10 milliseconds to search the TLB and 80 milliseconds to access the
+physical memory. If the TLB hit ratio is 0.6, the effective memory access time (in milliseconds) is
+_________.",NAT,2,,122,122,,no,true,
+CS3,CS,6,34,60,"Consider the basic block given below.
+
+a = b + c
+c = a + d
+d = b + c
+e = d - b
+a = e + b
+
+The minimum number of nodes and edges present in the DAG representation of the above basic
+block respectively are
+
+(A)   6 and 6
+(B)  8 and 10
+(C)  9 and 12
+(D)  4 and 4",MCQ,2,A,,,,no,true,
+CS3,CS,6,35,60,"Which one of the following problems is undecidable?
+(A)   Deciding if a given context-free grammar is ambiguous.
+(B)   Deciding if a given string is generated by a given context-free grammar.
+(C)   Deciding if the language generated by a given context-free grammar is empty.
+(D)   Deciding if the language generated by a given context-free grammar is finite.
+
+CS03 (GATE 2014)",MCQ,2,A,,,,no,true,
+CS3,CS,6,36,61,"Consider the following languages over the alphabet Σ = {0,1,ܿ}:
+
+ܮଵ= {0௡1௡ | ݊ ≥ 0}
+ܮଶ= {ݓܿݓ௥ |ݓ ∈ {0,1}∗}
+ܮଷ= {ݓݓ௥ |ݓ ∈ {0,1}∗}
+
+Here, ݓ௥   is the reverse of the string ݓ. Which of these languages are deterministic Context-free
+languages?
+(A)    None of the languages
+(B)    Only ܮଵ
+(C)    Only ܮଵ and ܮଶ
+(D)    All the three languages",MCQ,2,C,,,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_36_p61_fix.png",no,true,
+CS3,CS,6,37,61,"Suppose you want to move from 0 to 100 on the number line.  In each step, you either
+move right by a unit distance or you take a shortcut.  A shortcut is simply a pre-specified
+pair of integers ݅,݆ with ݅<݆.  Given a shortcut ݅,݆ if you are at position ݅ on the number
+line, you may directly move to ݆.    Suppose  ܶ(݇)  denotes the smallest number of steps
+needed to move from ݇ to 100.  Suppose further that there is at most 1 shortcut involving
+any number, and in particular from 9 there is a shortcut to 15.   Let  y and z be such that
+ܶ(9) = 1 + min(ܶ(ݕ),ܶ(ݖ)).  Then the value of the product ݕݖ is _____.",NAT,2,,150,150,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_37_p61_fix.png",no,true,
+CS3,CS,6,38,61,"Consider the decision problem 2CNFSAT defined as follows:
+
+{ ߔ | ߔ is a satisϐiable propositional formula in CNF with at most two literals per clause }
+
+For example, ߔ = (ݔଵ ˅ ݔଶ)⋀(ݔଵ ˅ ݔଷ
+തതത)⋀(ݔଶ ˅ ݔସ) is a Boolean formula and it is in 2CNFSAT.
+
+The decision problem 2CNFSAT is
+
+(A)   NP-Complete.
+(B)   solvable in polynomial time by reduction to directed graph reachability.
+(C)   solvable in constant  time since any input instance is satisfiable.
+(D)   NP-hard, but not NP-complete.",MCQ,2,B,,,,no,true,
+CS3,CS,6,39,61,"Suppose we have a balanced binary search tree ܶ holding݊
+numbers.  We are given two
+numbers ܮ and ܪ and wish to sum up all the numbers in ܶ that lie between  ܮ and ܪ.
+Suppose there are ݉
+such numbers in ܶ
+.  If the tightest upper bound  on the time to
+compute the sum is ܱ(݊
+௔log௕݊
++ ݉
+௖logௗ݊
+), the value of ܽ
++ 10ܾ+ 100ܿ+ 1000݀ is
+____.
+
+CS03 (GATE 2014)",NAT,2,,110,110,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_39_p61_fix.png",no,true,
+CS3,CS,6,40,62,"Consider a hash table with 100 slots. Collisions are resolved using chaining. Assuming simple
+uniform hashing, what is the probability that the first 3 slots are unfilled after the first 3 insertions?
+(A)   (97 × 97 × 97)/100ଷ
+(B)   (99 × 98 × 97)/100ଷ
+(C)   (97 × 96 × 95)/100ଷ
+(D)   (97 × 96 × 95)/(3! × 100ଷ)",MCQ,2,A,,,,no,true,
+CS3,CS,6,41,62,"Consider the pseudocode given below. The function DoSomething() takes as argument a
+pointer to the root of an arbitrary tree represented by the leftMostChild-rightSibling representation.
+Each node of the tree is of type treeNode.
+
+typedef struct treeNode* treeptr;
+
+struct treeNode
+{
+treeptr leftMostChild, rightSibling;
+};
+
+int DoSomething (treeptr tree)
+{
+int value=0;
+if (tree != NULL) {
+if (tree->leftMostChild == NULL)
+value = 1;
+else
+value =  DoSomething(tree->leftMostChild);
+value = value + DoSomething(tree->rightSibling);
+}
+return(value);
+}
+
+When the pointer to the root of a tree is passed as the argument to DoSomething, the value
+returned by the  function corresponds to the
+
+(A)   number of internal nodes in the tree.
+(B)   height of the tree.
+(C)   number of  nodes without a right sibling in the tree.
+(D)   number of leaf nodes in the tree.
+
+CS03 (GATE 2014)",MCQ,2,D,,,,no,true,
+CS3,CS,6,42,63,"Consider the C function given below. Assume that the array listA contains n (> 0) elements,
+sorted in ascending order.
+
+int ProcessArray(int *listA, int x, int n)
+{
+int i, j, k;
+i = 0;
+j = n-1;
+do {
+k = (i+j)/2;
+if (x <= listA[k])
+j = k-1;
+if (listA[k] <= x)
+i = k+1;
+}while (i <= j);
+
+if (listA[k] == x)
+return(k);
+else
+return -1;
+}
+
+Which one of the following statements about the function ProcessArray is CORRECT?
+
+(A)   It will run into an infinite loop when x is not in listA.
+(B)   It is an implementation of binary search.
+(C)   It will always find the maximum element in listA.
+(D)  It will return −1 even when x is present in listA.",MCQ,2,B,,,,no,true,
+CS3,CS,6,43,63,"An instruction pipeline has five stages, namely, instruction fetch (IF), instruction decode and
+register fetch (ID/RF), instruction execution (EX), memory access (MEM), and register writeback
+(WB) with stage latencies 1 ns, 2.2 ns, 2 ns, 1 ns, and 0.75 ns, respectively (ns stands for
+nanoseconds). To gain in terms of frequency, the designers have decided to split the ID/RF stage
+into three stages (ID, RF1, RF2) each of latency 2.2/3 ns. Also, the EX stage is split into two stages
+(EX1, EX2) each of latency 1 ns. The new design has a total of eight pipeline stages. A program
+has 20% branch instructions which execute in the EX stage and produce the next instruction pointer
+at the end of the EX stage in the old design and at the end of the EX2 stage in the new design. The
+IF stage stalls after fetching a branch instruction until the next instruction pointer is computed. All
+instructions other than the branch instruction have an average CPI of one in both the designs. The
+execution times of this program on the old and the new design are P and Q nanoseconds,
+respectively. The value of P/Q is __________.",NAT,2,,1.50,1.60,,no,true,
+CS3,CS,6,44,63,"The memory access time is 1 nanosecond for a read operation with a hit in cache, 5 nanoseconds
+for a read operation with a miss in cache, 2 nanoseconds for a write operation with a hit in cache
+and 10 nanoseconds for a write operation with a miss in cache. Execution of a sequence of
+instructions involves 100 instruction fetch operations, 60 memory operand read operations and 40
+memory operand write operations. The cache hit-ratio is 0.9.  The average memory access time (in
+nanoseconds) in executing the sequence of instructions is   __________.
+
+CS03 (GATE 2014)",NAT,2,,1.68,1.68,,no,true,
+CS3,CS,6,45,64,"Theܳ
+ଶܳ
+
+(A)
+(B)
+(C)
+(D)",MCQ,2,C,,,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_45_p64.png",no,true,
+CS3,CS,6,46,64,"Wit
+giv
+
+(A)",MCQ,2,C,,,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_46_p64_fix.png",no,true,
+CS3,CS,6,47,64,"The
+
+(A)",MCQ,2,A,,,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_47_p64_fix.png",no,true,
+CS3,CS,6,48,64,"Letܲ
+(∙
+
+4
+e above syܳ
+ଵܳ
+଴= 000
+)  001, 010, 0
+)  111, 110, 1
+)  100, 110, 1
+)  100, 011, 0
+th respect to
+ven, which of
+I)
+The
+exa
+II)
+The
+the
+)   I only
+e value of the
+)  −2ߨ
+t ܵ be a sam
+)  denotes th
+
+ynchronous
+0. The state se
+011
+101
+111
+001
+o the numeric
+f the followin
+e value of ܭ
+act value of t
+e value of ܭ
+definite inte
+(B)
+e integral giv
+(B)
+
+mple space an
+he probability
+
+sequential
+equence for
+cal evaluatio
+ng statement
+obtained usi
+the definite in
+obtained us
+egral.
+II only
+ven below is
+ߨ
+nd two mutu
+y of the even
+circuit bu
+this circuit f
+on of the defi
+ts is/are TRU
+ing the trape
+ntegral.
+ing the Simp
+(C)
+
+නݔଶ
+గ
+଴
+cos
+(C)
+
+ually exclusi
+nt,  the maxim
+
+ilt using J
+for the next 3
+inite integral
+UE?
+zoidal rule is
+pson’s rule is
+Both I and I
+s ݔ݀
+ݔ
+−ߨ
+ive events ܣ
+mum value o
+CO
+JK flip-flop
+3 clock cycle
+l, ܭ= ׬ ݔଶ
+௕
+௔
+s always gre
+s always equ
+II
+(D)
+(D)
+
+ܣand ܤbe su
+ofܲ
+(ܣ)ܲ(ܤ
+OMPUTER –
+ps is initia
+s  is
+ଶ݀ݔ, where ܽ
+ater than or e
+ual to the exa
+Neither I no
+2ߨ
+uch that   ܣ
+) is  _______
+–  CS
+
+alized with ܽ
+and ܾ are
+equal to the
+act value of
+or II
+∪ܤ=ܵ
+. If
+____.
+4
+
+CS03 (GATE 2014)",NAT,2,,0.25,0.25,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_48_p64.png",no,true,
+CS3,CS,6,49,65,"Consider the set of all functions ݂: {0,1, … ,2014} →{0,1, … ,2014} such that ݂൫݂(݅)൯=݅,
+for all 0 ≤݅
+≤2014. Consider the following statements:
+ܲ
+. For each such function it must be the case that for every ݅,݂(݅) =݅. ܳ
+. For each such function it must be the case that for some ݅,݂(݅) =݅. ܴ
+. Each such function must be onto.
+
+Which one of the following is CORRECT?
+
+(A)  ܲ, ܳ and ܴ are true
+(B)  Only ܳ and ܴ are true
+(C)  Only ܲ and ܳ are true
+(D)  Only ܴ is true",MCQ,2,B,,,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_49_p65_fix.png",no,true,
+CS3,CS,6,50,65,"There are two elements ݔ, ݕ in a group (ܩ,∗) such that every element in the group can be
+written as a product of some number of x's and ݕ's in some order. It is known that
+
+ݔ∗ݔ= ݕ∗ݕ= ݔ∗ݕ∗ݔ∗ݕ= ݕ∗ݔ∗ݕ∗ݔ=݁
+
+where ݁ is the identity element. The maximum number of elements in such a group is
+__________.",NAT,2,,4,4,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_50_p65_fix.png",no,true,
+CS3,CS,6,51,65,"If ܩ is a forest with ݊ vertices and ݇ connected components, how many edges does ܩ have?
+(A)   ہ݊/݇ۂ
+(B)   ڿ݊/݇ۀ
+(C) ݊
+−݇
+
+(D)   ݊
+−݇
++ 1",MCQ,2,C,,,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_51_p65_fix.png",no,true,
+CS3,CS,6,52,65,"Let  ߜ denote the minimum degree of a vertex in a graph.  For all planar graphs on ݊ vertices with
+ߜ ≥3, which one of the following is TRUE?
+(A)    In any planar embedding, the number of faces is at least
+௡
+ଶ+ 2
+(B)    In any planar embedding, the number of faces is less than
+௡
+ଶ+ 2
+(C)    There is a planar embedding in which the number of faces is less than
+௡
+ଶ+ 2
+
+(D)    There is a planar embedding in which the number of faces is at most
+௡
+ఋାଵ
+
+CS03 (GATE 2014)",MCQ,2,A,,,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_52_p65_fix.png",no,true,
+CS3,CS,6,53,66,"The CORRECT formula for the sentence, “not all rainy days are cold” is
+
+(A)   ∀d (Rainy(d) ∧∼Cold(d))
+
+(B)   ∀d (∼Rainy(d) → Cold(d))
+
+(C)   ∃d (∼Rainy(d) → Cold(d))
+
+(D)   ∃d (Rainy(d) ∧∼Cold(d))",MCQ,2,D,,,,no,true,
+CS3,CS,6,54,66,"Consider the following relational schema:
+
+employee(empId,empName,empDept)
+customer(custId,custName,salesRepId,rating)
+
+salesRepId is a foreign key referring to empId of the employee relation. Assume that each
+employee makes a sale to at least one customer. What does the following query return?
+
+SELECT empName
+FROM employee E
+WHERE NOT EXISTS (SELECT custId
+FROM customer C
+WHERE C.salesRepId = E.empId
+AND C.rating <> ’GOOD’);
+
+(A)    Names of all the employees with at least one of their customers having a ‘GOOD’ rating.
+(B)    Names of all the employees with at most one of their customers having a ‘GOOD’ rating.
+(C)    Names of all the employees with none of their customers having a ‘GOOD’ rating.
+(D)    Names of all the employees with all their customers having a ‘GOOD’ rating.",MCQ,2,D,,,,no,true,
+CS3,CS,6,55,66,"Let  ⊕ denote the Exclusive OR (XOR) operation. Let ‘1’ and ‘0’ denote the binary constants.
+Consider the following Boolean expression for F over two variables P and Q:
+
+ܨ(ܲ,ܳ
+) = ൫(1⨁ܲ)⨁(ܲ⨁ܳ)൯ ⨁ ((ܲ⨁ܳ)⨁(ܳ⨁0))
+
+The equivalent expression for F is
+
+(A)  ܲ
++ܳ
+
+(B)  ܲ
++ܳ
+തതതതതതതത
+(C)  ܲ⨁ܳ
+(D)  ܲ⨁ܳ
+തതതതതതത
+
+CS03 (GATE 2014)
+Key / Range
+Marks
+Key / Range
+Marks
+1
+D
+1
+24
+B
+1
+2
+C
+1
+25
+D
+1
+3
+C
+1
+26
+1 to 1
+2
+4
+C
+1
+27
+256 to 256
+2
+5
+C
+1
+28
+A
+2
+6
+B
+2
+29
+A
+2
+7
+D
+2
+30
+D
+2
+8
+D
+2
+31
+7 to 7
+2
+9
+C
+2
+32
+5.5 to 5.5
+2
+10
+C
+2
+33
+122 to 122
+2
+1
+D
+1
+34
+A
+2
+2
+D
+1
+35
+A
+2
+3
+5 to 5
+1
+36
+C
+2
+4
+A
+1
+37
+150 to 150
+2
+5
+2 to 2
+1
+38
+B
+2
+6
+4 to 4
+1
+39
+110 to 110
+2
+7
+B
+1
+40
+A
+2
+8
+C
+1
+41
+D
+2
+9
+C
+1
+42
+B
+2
+10
+A
+1
+43
+1.50 to 1.60
+2
+11
+7 to 7
+1
+44
+1.68 to 1.68
+2
+12
+A
+1
+45
+C
+2
+13
+19 to 19
+1
+46
+C
+2
+14
+A
+1
+47
+A
+2
+15
+3 to 3
+1
+48
+0.25 to 0.25
+2
+16
+C
+1
+49
+B
+2
+17
+C
+1
+50
+4 to 4
+2
+18
+D
+1
+51
+C
+2
+19
+B
+1
+52
+A
+2
+20
+6 to 6
+1
+53
+D
+2
+21
+A
+1
+54
+D
+2
+22
+B
+1
+55
+D
+2
+23
+B
+1
+SESSION ‐ 3
+Answer Keys for CS ‐ Computer Science and Information Technology
+Section Q. No.
+SESSION ‐ 3
+Section Q. No.",MCQ,2,D,,,"review/GATE_CS1,2,3_2014/images/q_CS3_CS_55_p66_fix.png",no,true,
